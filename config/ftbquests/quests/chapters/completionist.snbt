@@ -1,0 +1,471 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "gear"
+	filename: "completionist"
+	group: ""
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	id: "7B09010200000001"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7B08010200000001"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "7B09010308010000"
+			rewards: [
+				{
+					id: "7B0901050801000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901050801000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010408010001"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B01010200000001"]
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "7B09010301010000"
+			rewards: [
+				{
+					id: "7B0901050101000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901050101000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010401010001"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B02010200000001"]
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "7B09010302010000"
+			rewards: [
+				{
+					id: "7B0901050201000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901050201000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010402010001"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B03010200000001"]
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "7B09010303010000"
+			rewards: [
+				{
+					id: "7B0901050301000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901050301000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010403010001"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B04010200000001"]
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "7B09010304010000"
+			rewards: [
+				{
+					id: "7B0901050401000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901050401000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010404010001"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B05010200000001"]
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "7B09010305010000"
+			rewards: [
+				{
+					id: "7B0901050501000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901050501000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010405010001"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B06010200000001"]
+			icon: {
+				id: "minecraft:bricks"
+			}
+			id: "7B09010306010000"
+			rewards: [
+				{
+					id: "7B0901050601000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901050601000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010406010001"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B07010200000001"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "7B09010307010000"
+			rewards: [
+				{
+					id: "7B0901050701000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901050701000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010407010001"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B3C010200000001"]
+			icon: {
+				id: "supplementaries:globe"
+			}
+			id: "7B0901033C010000"
+			rewards: [
+				{
+					id: "7B0901053C01000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901053C01000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B0901043C010001"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B20010200000001"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "7B09010320010000"
+			rewards: [
+				{
+					id: "7B0901052001000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901052001000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010420010001"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B2A010200000001"]
+			icon: {
+				id: "ae2:controller"
+			}
+			id: "7B0901032A010000"
+			rewards: [
+				{
+					id: "7B0901052A01000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901052A01000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B0901042A010001"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7B23010200000001"]
+			icon: {
+				id: "sophisticatedstorage:controller"
+			}
+			id: "7B09010323010000"
+			rewards: [
+				{
+					id: "7B0901052301000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901052301000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010423010001"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7B2B010200000001"]
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "7B0901032B010000"
+			rewards: [
+				{
+					id: "7B0901052B01000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901052B01000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B0901042B010001"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7B2D010200000001"]
+			icon: {
+				id: "toms_storage:storage_terminal"
+			}
+			id: "7B0901032D010000"
+			rewards: [
+				{
+					id: "7B0901052D01000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901052D01000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B0901042D010001"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7B31010200000001"]
+			icon: {
+				id: "mekanism:metallurgic_infuser"
+			}
+			id: "7B09010331010000"
+			rewards: [
+				{
+					id: "7B0901053101000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901053101000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010431010001"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7B30010200000001"]
+			icon: {
+				id: "minecraft:ender_chest"
+			}
+			id: "7B09010330010000"
+			rewards: [
+				{
+					id: "7B0901053001000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0901053001000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B09010430010001"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"7B09010308010000"
+				"7B09010301010000"
+				"7B09010302010000"
+				"7B09010303010000"
+				"7B09010304010000"
+				"7B09010305010000"
+				"7B09010306010000"
+				"7B09010307010000"
+				"7B0901033C010000"
+				"7B09010320010000"
+				"7B0901032A010000"
+				"7B09010323010000"
+				"7B0901032B010000"
+				"7B0901032D010000"
+				"7B09010331010000"
+				"7B09010330010000"
+			]
+			id: "7B090103FFFF0000"
+			rewards: [
+				{
+					id: "7B090105FFFF000B"
+					type: "xp"
+					xp: 500
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B090105FFFF000C"
+					table_id: 8863084092434939909L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B090104FFFF0001"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 7.5d
+		}
+	]
+}

@@ -1,0 +1,318 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farmers_delight"
+	group: "7B00000100000004"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "7B20010200000001"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7B20010300010000"
+			rewards: [
+				{
+					id: "7B2001050001000B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2001050001000C"
+					table_id: 8863084092434939905L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B20010400010001"
+				item: { count: 1, id: "farmersdelight:flint_knife" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B20010300010000"]
+			id: "7B20010300020000"
+			rewards: [{
+				id: "7B2001050002000B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7B20010400020001"
+				item: { count: 1, id: "farmersdelight:cutting_board" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B20010300010000"]
+			id: "7B20010300030000"
+			rewards: [
+				{
+					id: "7B2001050003000B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2001050003000C"
+					table_id: 8863084092434939905L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7B20010400030001"
+					item: { count: 1, id: "farmersdelight:cabbage_seeds" }
+					type: "item"
+				}
+				{
+					id: "7B20010400030002"
+					item: { count: 1, id: "farmersdelight:tomato_seeds" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B20010300020000"]
+			id: "7B20010300040000"
+			rewards: [
+				{
+					id: "7B2001050004000B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2001050004000C"
+					table_id: 8863084092434939906L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B20010400040001"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B20010300020000"]
+			id: "7B20010300050000"
+			rewards: [{
+				id: "7B2001050005000B"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "7B20010400050001"
+				item: { count: 1, id: "farmersdelight:skillet" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B20010300050000"]
+			id: "7B20010300060000"
+			rewards: [
+				{
+					id: "7B2001050006000B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2001050006000C"
+					table_id: 8863084092434939906L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B20010400060001"
+				item: { count: 1, id: "farmersdelight:stove" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B20010300010000"]
+			id: "7B20010300070000"
+			rewards: [
+				{
+					id: "7B2001050007000B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2001050007000C"
+					table_id: 8863084092434939905L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7B20010400070001"
+					item: { count: 1, id: "farmersdelight:organic_compost" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7B20010400070002"
+					item: { count: 1, id: "farmersdelight:rich_soil" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B20010300030000"]
+			id: "7B20010300080000"
+			rewards: [
+				{
+					id: "7B2001050008000B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2001050008000C"
+					table_id: 8863084092434939906L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7B20010400080001"
+					item: { count: 1, id: "farmersdelight:onion" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7B20010400080002"
+					item: { count: 1, id: "farmersdelight:rice" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7B20010300070000"]
+			id: "7B20010300090000"
+			rewards: [{
+				id: "7B2001050009000B"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "7B20010400090001"
+					item: { count: 1, id: "farmersdelight:straw" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7B20010400090002"
+					item: { count: 1, id: "farmersdelight:rope" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B20010300040000"]
+			id: "7B200103000A0000"
+			rewards: [
+				{
+					id: "7B200105000A000B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B200105000A000C"
+					table_id: 8863084092434939906L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B200104000A0001"
+				item: { count: 1, id: "farmersdelight:vegetable_soup" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B200103000A0000"]
+			id: "7B200103000B0000"
+			rewards: [
+				{
+					id: "7B200105000B000B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B200105000B000C"
+					table_id: 8863084092434939907L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B200104000B0001"
+				item: { count: 1, id: "farmersdelight:hamburger" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B20010300060000"]
+			id: "7B200103000C0000"
+			rewards: [
+				{
+					id: "7B200105000C000B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B200105000C000C"
+					table_id: 8863084092434939907L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7B200104000C0001"
+					item: { count: 1, id: "farmersdelight:iron_knife" }
+					type: "item"
+				}
+				{
+					id: "7B200104000C0002"
+					item: { count: 1, id: "farmersdelight:diamond_knife" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+	]
+}

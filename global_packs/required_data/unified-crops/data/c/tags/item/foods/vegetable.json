@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "pamhc2crops:cornitem",
+    "pamhc2crops:lettuceitem",
+    "pamhc2crops:onionitem",
+    "pamhc2crops:tomatoitem"
+  ]
+}

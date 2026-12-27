@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:crops/strawberry"
+    }
+  ],
+  "result": {
+    "id": "pamhc2crops:strawberryseeditem"
+  }
+}

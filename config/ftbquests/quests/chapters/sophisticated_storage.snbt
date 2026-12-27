@@ -1,0 +1,336 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "sophisticated_storage"
+	group: "7B00000100000006"
+	icon: {
+		id: "sophisticatedstorage:controller"
+	}
+	id: "7B23010200000001"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7B23010300010000"
+			rewards: [
+				{
+					id: "7B2301050001000B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2301050001000C"
+					table_id: 8863084092434939905L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B23010400010001"
+				item: { count: 1, id: "sophisticatedstorage:barrel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B23010300010000"]
+			id: "7B23010300020000"
+			rewards: [
+				{
+					id: "7B2301050002000B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2301050002000C"
+					table_id: 8863084092434939905L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B23010400020001"
+				item: { count: 1, id: "sophisticatedstorage:upgrade_base" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B23010300020000"]
+			id: "7B23010300030000"
+			rewards: [
+				{
+					id: "7B2301050003000B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2301050003000C"
+					table_id: 8863084092434939905L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B23010400030001"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B23010300030000"]
+			id: "7B23010300040000"
+			rewards: [
+				{
+					id: "7B2301050004000B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2301050004000C"
+					table_id: 8863084092434939906L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B23010400040001"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_2" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B23010300040000"]
+			id: "7B23010300050000"
+			rewards: [{
+				id: "7B2301050005000B"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "7B23010400050001"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_3" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B23010300050000"]
+			id: "7B23010300060000"
+			rewards: [
+				{
+					id: "7B2301050006000B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2301050006000C"
+					table_id: 8863084092434939907L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B23010400060001"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B23010300010000"]
+			id: "7B23010300070000"
+			rewards: [
+				{
+					id: "7B2301050007000B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2301050007000C"
+					table_id: 8863084092434939905L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B23010400070001"
+				item: { count: 1, id: "sophisticatedstorage:copper_chest" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B23010300070000"]
+			id: "7B23010300080000"
+			rewards: [
+				{
+					id: "7B2301050008000B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2301050008000C"
+					table_id: 8863084092434939906L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B23010400080001"
+				item: { count: 1, id: "sophisticatedstorage:iron_chest" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B23010300080000"]
+			id: "7B23010300090000"
+			rewards: [
+				{
+					id: "7B2301050009000B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B2301050009000C"
+					table_id: 8863084092434939907L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B23010400090001"
+				item: { count: 1, id: "sophisticatedstorage:netherite_chest" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B23010300020000"]
+			id: "7B230103000A0000"
+			rewards: [{
+				id: "7B230105000A000B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7B230104000A0001"
+				item: { count: 1, id: "sophisticatedstorage:pickup_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7B23010300020000"]
+			id: "7B230103000B0000"
+			rewards: [
+				{
+					id: "7B230105000B000B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B230105000B000C"
+					table_id: 8863084092434939906L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B230104000B0001"
+				item: { count: 1, id: "sophisticatedstorage:void_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7B23010300020000"]
+			id: "7B230103000C0000"
+			rewards: [
+				{
+					id: "7B230105000C000B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B230105000C000C"
+					table_id: 8863084092434939906L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B230104000C0001"
+				item: { count: 1, id: "sophisticatedstorage:compacting_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7B23010300060000"
+				"7B23010300090000"
+			]
+			id: "7B230103000D0000"
+			rewards: [
+				{
+					id: "7B230105000D000B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B230105000D000C"
+					table_id: 8863084092434939908L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7B230104000D0001"
+					item: { count: 1, id: "sophisticatedstorage:controller" }
+					type: "item"
+				}
+				{
+					id: "7B230104000D0002"
+					item: { count: 1, id: "sophisticatedstorage:storage_link" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B23010300010000"]
+			id: "7B230103000E0000"
+			rewards: [{
+				id: "7B230105000E000B"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "7B230104000E0001"
+				item: { count: 1, id: "sophisticatedstorage:limited_barrel_1" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+	]
+}

@@ -1,0 +1,104 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "welcome"
+	group: ""
+	icon: {
+		id: "minecraft:book"
+	}
+	id: "7B08010200000001"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7B08010300010000"
+			rewards: [{
+				id: "7B0801050001000B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7B08010400010001"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B08010300010000"]
+			id: "7B08010300020000"
+			rewards: [{
+				id: "7B0801050002000B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7B08010400020001"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B08010300020000"]
+			id: "7B08010300030000"
+			rewards: [{
+				id: "7B0801050003000B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7B08010400030001"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B08010300030000"]
+			id: "7B08010300040000"
+			rewards: [{
+				id: "7B0801050004000B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7B08010400040001"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B08010300040000"]
+			id: "7B08010300050000"
+			rewards: [{
+				id: "7B0801050005000B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7B08010400050001"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B08010300050000"]
+			id: "7B08010300060000"
+			rewards: [{
+				id: "7B0801050006000B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7B08010400060001"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

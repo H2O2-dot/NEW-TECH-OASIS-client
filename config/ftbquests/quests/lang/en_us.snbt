@@ -1,0 +1,2218 @@
+{
+	chapter.25E1A543BDDB7923.title: "Projects"
+	chapter.33BFC882B88ED125.title: "Steam 'n' Rails"
+	chapter.7769D7B5E6841165.title: "Create"
+	chapter.79CC8FA7F96C20E8.title: "Equipment"
+	chapter.7B01010200000001.title: "Getting Started"
+	chapter.7B02010200000001.title: "Mining \\& Caving"
+	chapter.7B03010200000001.title: "Farming \\& Food"
+	chapter.7B04010200000001.title: "The Nether"
+	chapter.7B05010200000001.title: "The End"
+	chapter.7B06010200000001.title: "Building \\& Decoration"
+	chapter.7B07010200000001.title: "Enchanting \\& Brewing"
+	chapter.7B08010200000001.title: "Welcome"
+	chapter.7B09010200000001.title: "Completionist"
+	chapter.7B20010200000001.title: "Farmer's Delight"
+	chapter.7B23010200000001.title: "Sophisticated Storage"
+	chapter.7B2A010200000001.title: "Applied Energistics 2"
+	chapter.7B2B010200000001.title: "Sophisticated Backpacks"
+	chapter.7B2D010200000001.title: "Tom's Simple Storage"
+	chapter.7B30010200000001.title: "Quality of Life"
+	chapter.7B31010200000001.title: "Mekanism"
+	chapter.7B3C010200000001.title: "Supplementaries"
+	chapter_group.36387A651839BFDA.title: "Create"
+	chapter_group.7B00000100000001.title: "Universal · Vanilla"
+	chapter_group.7B00000100000002.title: "Universal · Mod Content"
+	chapter_group.7B00000100000003.title: "Universal · Quality of Life"
+	chapter_group.7B00000100000004.title: "Universal · Food and Farming"
+	chapter_group.7B00000100000006.title: "Universal · Tech and Automation"
+	quest.009B588D51418EAA.quest_desc: [
+		"Display Links turn any value into text: a train schedule, a fluid level, an item count."
+		""
+		"Show it on Display Boards or Nixie Tubes."
+	]
+	quest.009B588D51418EAA.title: "Display Boards"
+	quest.031C33DED2EFC5A7.quest_desc: [
+		"Stations are the stops on your network. Select a track, then place the Station beside it."
+		""
+		"Open its menu and switch to Assembly Mode to build a train there. Trains can only be taken apart again at a station."
+		""
+		"Stations are crafted from Train Casing; make a couple of extra casings for your bogeys."
+	]
+	quest.031C33DED2EFC5A7.title: "Train Station"
+	quest.03D2BB4268FF1D61.quest_desc: [
+		"Upgrade your Backtank, Diving Helmet and Diving Boots with netherite at a smithing table. With netherite leggings too, the full set makes you immune to fire and lava and lets you see in it."
+		""
+		"Walk the floor of the Nether's lava seas."
+	]
+	quest.03D2BB4268FF1D61.title: "Netherite Diving Gear"
+	quest.041DC559B39F9318.quest_desc: [
+		"Zinc is a new ore that spawns underground. Smelt it or wash crushed ore with a Fan to make ingots."
+		""
+		"You will need it for brass."
+	]
+	quest.041DC559B39F9318.title: "Zinc"
+	quest.05C2800C8FB7FC81.quest_desc: [
+		"Craft brass casing the same way as andesite casing: right click a log with a brass ingot."
+		""
+		"Brass casing is the frame for the stronger machines."
+	]
+	quest.05C2800C8FB7FC81.title: "Brass Casing"
+	quest.060551E84F3A2959.quest_desc: [
+		"Funnels move items on and off belts and into inventories. Once you can press iron sheets, Chutes carry items up and down."
+		""
+		"A funnel with a filter will only pass the item you set."
+	]
+	quest.060551E84F3A2959.title: "Funnels"
+	quest.0632092E58B014DB.quest_desc: [
+		"Save a build as a schematic, then print it elsewhere. The Schematicannon builds it for you from your inventory and gunpowder."
+		""
+		"Use the Schematic and Quill to select an area."
+	]
+	quest.0632092E58B014DB.title: "Schematics"
+	quest.0670829A73FDC2D7.quest_desc: [
+		"The end of the tree. Chromatic Compound is made in a heated basin and, after absorbing enough light, becomes Refined Radiance."
+		""
+		"Check your recipe viewer for the exact recipe."
+	]
+	quest.0670829A73FDC2D7.title: "Refined Radiance"
+	quest.077FB31FDEABA06C.quest_desc: [
+		"Feed copper and zinc into a heated mixer automatically and belt the brass away. Keep the Blaze Burner fed."
+		""
+		"Brass goes into almost every advanced machine, so it pays to have plenty."
+	]
+	quest.077FB31FDEABA06C.title: "Project: Brass Factory"
+	quest.093584C275BCEA9D.quest_desc: [
+		"The Hose Pulley sucks up (or pours out) large bodies of fluid. Lower it into a lava lake and it will drain it."
+		""
+		"It is the right way to supply a big lava setup."
+	]
+	quest.093584C275BCEA9D.title: "Hose Pulley"
+	quest.09FC33824A470023.quest_desc: [
+		"Belts carry items between machines. Right click two shafts in a line with Belt Connectors to link them."
+		""
+		"Items on belts can be processed along the way by a Press, a Saw, or a Fan."
+	]
+	quest.09FC33824A470023.title: "Mechanical Belt"
+	quest.0E6A70DE20166D82.quest_desc: [
+		"Put machines together for the first time. Build a lava and water cobblestone generator and point a Mechanical Drill at it, feeding the drops into a chest."
+		""
+		"Endless stone is the raw material for the next few projects. Tick the box and hand in a few stacks."
+	]
+	quest.0E6A70DE20166D82.title: "Project: Cobblestone Generator"
+	quest.11213AD740BC0F9A.quest_desc: [
+		"The Rope Pulley raises and lowers a contraption on a rope. It is the basis of elevators and cranes."
+		""
+		"A Gantry Carriage lets you do the same sideways."
+	]
+	quest.11213AD740BC0F9A.title: "Rope Pulley"
+	quest.12CEF6D0015D619D.quest_desc: [
+		"A Gearbox splits rotation in several directions. A Clutch cuts power when it gets a redstone signal. A Gearshift reverses it."
+		""
+		"Together they let a single power source drive many different jobs."
+	]
+	quest.12CEF6D0015D619D.title: "Gearbox, Clutch, Gearshift"
+	quest.132463EBF3008F15.quest_desc: [
+		"With a Backtank, the Diving Helmet lets you breathe underwater, slowly using up the tank's air. Diving Boots let you sink quickly and walk and jump on the sea floor."
+		""
+		"The boots also stop Mechanical Belts carrying you along. Handy for underwater builds, harbours and shipwrecks."
+	]
+	quest.132463EBF3008F15.title: "Diving Gear"
+	quest.13FA75146BE53137.quest_desc: [
+		"Semaphores go on a pole above a Train Signal and show its state."
+		""
+		"On a brass signal with several exits, a second semaphore above the first shows whether any or all paths are blocked."
+	]
+	quest.13FA75146BE53137.title: "Semaphores"
+	quest.1454F911712FF513.quest_desc: [
+		"Redstone Links send signals wirelessly. Set a frequency with two items, and every link with the same items shares the signal."
+		""
+		"Pulse Repeaters and Timers help you shape the signal."
+	]
+	quest.1454F911712FF513.title: "Redstone Link"
+	quest.152C465520C24558.quest_desc: [
+		"Put a Conductor Cap on Andesite Casing to build a Conductor: a little helper that rides your trains."
+		""
+		"Conductors press buttons and flip levers they look at, and can carry a toolbox. Match cap colours to control which conductors respond."
+	]
+	quest.152C465520C24558.title: "Conductors"
+	quest.15A355156E7A4392.quest_desc: [
+		"Unlike your iron farm, this handles the ore you mine, and gets extra out of every trip. Run your raw ore through Crushing Wheels, then wash it with a fan. Raw iron crushes into crushed iron with a chance of experience, and washing it gives 9 nuggets with a chance of redstone."
+		""
+		"Gold gives quartz the same way. Belt it all together so your mining trips process themselves."
+	]
+	quest.15A355156E7A4392.title: "Project: Ore Processing"
+	quest.1706586E4251428B.quest_desc: [
+		"Monorail track has its own bogeys and hangs a train off a single rail."
+		""
+		"Try one for a skyline line between bases."
+	]
+	quest.1706586E4251428B.title: "Monorail"
+	quest.1AF9D599B1A1865F.quest_desc: [
+		"The Saw cuts logs into planks, chops trees down, and stonecuts items for you."
+		""
+		"Placed on a belt line it is an automatic carpentry station."
+	]
+	quest.1AF9D599B1A1865F.title: "Mechanical Saw"
+	quest.1B22004E0F64F66E.quest_desc: [
+		"Select a track, then place a Switch nearby. It sends trains passing its marker left, straight or right."
+		""
+		"Use it to cycle right, sneak-use to cycle left, or set it with redstone. Power the bottom to lock it."
+	]
+	quest.1B22004E0F64F66E.title: "Track Switches"
+	quest.1CBBD2E5FACCE72B.quest_desc: [
+		"Locometal blocks, boilers and smokeboxes make your locomotive look the part. Paint them with a Paint Brush."
+		""
+		"Smokestacks puff smoke from the top of your engine."
+	]
+	quest.1CBBD2E5FACCE72B.title: "Locometal"
+	quest.2092D9D5951E48E9.quest_desc: [
+		"Cut zinc ingots in a Stonecutter to make copycats. Right click one while holding any full block and it takes on that block's look; click again to turn it, and use a Wrench to reset it."
+		""
+		"They make your machines and airships look like part of the build instead of grey boxes."
+	]
+	quest.2092D9D5951E48E9.title: "Copycat Blocks"
+	quest.21066DE443C86344.quest_desc: [
+		"Held in your off-hand, the Extendo Grip greatly increases your reach. It is a Mechanical Crafter recipe."
+		""
+		"While you wear a Backtank it uses air instead of durability, so it never wears out. Perfect for tall machines."
+	]
+	quest.21066DE443C86344.title: "Extendo Grip"
+	quest.2449301709BD1EB2.quest_desc: [
+		"Mill your cobblestone into gravel, then wash the gravel with an Encased Fan blowing through water."
+		""
+		"Each gravel gives a 12.5% chance of an iron nugget and a 25% chance of flint. Keep the flint: the Andesite Factory needs it."
+		""
+		"The same washing trick works on other blocks: red sand (mill it from granite) gives gold nuggets, and soul sand gives quartz."
+	]
+	quest.2449301709BD1EB2.title: "Project: Iron Farm"
+	quest.246226A6919CF5ED.quest_desc: [
+		"Casings are the frame for every machine. Right click a log with Andesite Alloy to make Andesite Casing."
+		""
+		"Casing also covers a shaft or cogwheel to make a neat, encased version."
+	]
+	quest.246226A6919CF5ED.title: "Andesite Casing"
+	quest.2781D98AD14F4DEA.quest_desc: [
+		"Narrow and wide gauge tracks come in every wood type. Each gauge needs its own bogeys."
+		""
+		"Narrow gauge is great for tight mine railways; wide gauge for big mainline trains."
+	]
+	quest.2781D98AD14F4DEA.title: "Narrow and Wide Gauge"
+	quest.281652550AB417EB.quest_desc: [
+		"Not near water? A Windmill Bearing turns a structure in front of it into a windmill. It needs at least 8 sail-like blocks; Windmill Sails stick to each other without glue."
+		""
+		"Right click the bearing to start it. More sails means more speed."
+	]
+	quest.281652550AB417EB.title: "Windmill"
+	quest.29C4AEBBED144162.quest_desc: [
+		"Contraptions only move what is connected. Super Glue groups blocks together: click two corners to glue the area between them."
+		""
+		"Punch a glued area with the glue in hand to remove it."
+	]
+	quest.29C4AEBBED144162.title: "Super Glue"
+	quest.2B3EF66E55543BD8.quest_desc: [
+		"A Sequenced Gearshift runs a rotation program: turn this much, wait, then turn that much."
+		""
+		"Great for pistons and doors that need exact timing."
+	]
+	quest.2B3EF66E55543BD8.title: "Sequenced Gearshift"
+	quest.2B55AB4C0358AE0B.quest_desc: [
+		"A Piston pushes a structure in a line. Add Piston Extension Poles behind it to make the stroke longer."
+		""
+		"Use it for doors, elevators and anything that needs to slide."
+	]
+	quest.2B55AB4C0358AE0B.title: "Mechanical Piston"
+	quest.2BE024A205775B96.quest_desc: [
+		"Place a Water Wheel against flowing water for free, endless power."
+		""
+		"Water wheels spin slowly but provide steady stress. Use a larger cogwheel ratio to speed things up."
+	]
+	quest.2BE024A205775B96.title: "Water Wheel"
+	quest.35318D85DBDBF88B.quest_desc: [
+		"Now that you can press gold sheets, make a Wrench. It rotates blocks, picks machines back up instantly, and configures many components."
+		""
+		"Sneak and right click with it to pick a block up."
+	]
+	quest.35318D85DBDBF88B.title: "Wrench"
+	quest.3576EEDB9CCAE062.quest_desc: [
+		"Kelp is Create's rubber. Smelt or smoke it to dry it: Mechanical Belts, Funnels and Spouts all need Dried Kelp, and Hose Pulleys take a Dried Kelp Block."
+		""
+		"Kelp grows fast underwater, so plant a patch early. Automating it is a Project of its own."
+	]
+	quest.3576EEDB9CCAE062.title: "Dried Kelp"
+	quest.35A09C5A95B9DD30.quest_desc: [
+		"Press iron ingots into Iron Sheets. They go into Encased Fans, Funnels and Chutes, Super Glue, the Mixer's whisk, Saws, Harvesters and Item Vaults."
+		""
+		"Keep a belt of ingots running under the press and you will never run short."
+	]
+	quest.35A09C5A95B9DD30.title: "Iron Sheets"
+	quest.36C632080F52C99B.quest_desc: [
+		"A Mechanical Saw fells a whole tree at once. Add a Deployer holding saplings to replant, and bone meal to speed it up."
+		""
+		"Wood for every casing you will ever need."
+	]
+	quest.36C632080F52C99B.title: "Project: Tree Farm"
+	quest.398876E1DCE7F037.quest_desc: [
+		"A Backtank is a wearable tank of pressurised air. Place it and give it rotation to fill it; the faster it spins, the faster it fills."
+		""
+		"Wear it on your back and other Create gear draws on it: diving helmets, the Extendo Grip and the Potato Cannon."
+	]
+	quest.398876E1DCE7F037.title: "Copper Backtank"
+	quest.3A0F97042370EA0C.quest_desc: [
+		"A Shaft carries rotation in a straight line. Place a Shaft next to a rotating block and it will spin too."
+		""
+		"Rotation has two numbers: speed (RPM) and stress. Keep both in mind."
+	]
+	quest.3A0F97042370EA0C.title: "Shafts"
+	quest.3A4BC7716F2029B9.quest_desc: [
+		"Andesite is renewable in Create: a Mechanical Press over a Basin compacts 2 flint, 1 gravel and some lava into andesite. Your iron farm already makes the flint and gravel."
+		""
+		"Then mix that andesite with iron nuggets from the same farm to make Andesite Alloy, automatically."
+	]
+	quest.3A4BC7716F2029B9.title: "Project: Andesite Factory"
+	quest.3A66462861B4969E.quest_desc: [
+		"Arrange Mechanical Crafters in the shape of a crafting grid and they will assemble any recipe you feed them."
+		""
+		"Use a Wrench to set the direction items are passed."
+	]
+	quest.3A66462861B4969E.title: "Mechanical Crafter"
+	quest.3B3FF0F1BBD4D8ED.quest_desc: [
+		"A small, simple rail cart for getting around before you have a full train."
+		""
+		"Pick it up again with a wrench."
+	]
+	quest.3B3FF0F1BBD4D8ED.title: "Handcar"
+	quest.3E13CE882E876E3A.quest_desc: [
+		"Mounted on a contraption, the Harvester reaps crops and the Plough tills the soil. Perfect for a farm."
+		""
+		"Combine them with a Mechanical Bearing for a moving farm."
+	]
+	quest.3E13CE882E876E3A.title: "Harvester and Plough"
+	quest.3F452D140A574530.quest_desc: [
+		"The Drill breaks whatever it faces. Put it on a contraption and you have an automatic miner."
+		""
+		"Remember the stress cost: bigger machines need more power."
+	]
+	quest.3F452D140A574530.title: "Mechanical Drill"
+	quest.3FBD9D7C59FC42D9.quest_desc: [
+		"Belts are made from dried kelp, and big factories need a lot of belts. Grow kelp underwater, cut it with Mechanical Saws, and blow it through fire with an Encased Fan to dry it."
+		""
+		"Dried kelp blocks also make good furnace fuel."
+	]
+	quest.3FBD9D7C59FC42D9.title: "Project: Kelp Farm"
+	quest.41B89DC3CE373DEA.quest_desc: [
+		"Place the Press over a Depot (or a belt) and feed it ingots to make sheets. Sheets unlock nearly every mid-game recipe."
+		""
+		"It needs rotation from the side, and a Hand Crank is enough for your first few sheets: just keep cranking."
+	]
+	quest.41B89DC3CE373DEA.title: "Mechanical Press"
+	quest.4328CD94686BFEBA.quest_desc: [
+		"A Spout fills items with liquid as they pass beneath it. An Item Drain empties them again."
+		""
+		"Use them to make potions, fill buckets, or bottle honey."
+	]
+	quest.4328CD94686BFEBA.title: "Spout and Item Drain"
+	quest.47E272DB2DB104B0.quest_desc: [
+		"The Arm picks up items from one place and puts them in another. Select its inputs and outputs before placing it, and it will run your factory."
+		""
+		"It is the heart of compact automation."
+	]
+	quest.47E272DB2DB104B0.title: "Mechanical Arm"
+	quest.4978B86F57E43FCE.quest_desc: [
+		"The Millstone grinds items: wheat into flour, ores into crushed ore, and more. Power it from the side with cogwheels."
+		""
+		"Throw items in the top, then right click it to take the result, or pull it out with a hopper or funnel."
+	]
+	quest.4978B86F57E43FCE.title: "Millstone"
+	quest.4B2ED97BEA0D74D3.quest_desc: [
+		"Create has a full railway system. To lay track in bulk, click an existing track, then a second spot: Create fills in the run, including turns and slopes."
+		""
+		"Hold sprint while connecting for the longest possible bend, and keep blocks in your off-hand to pave under the track automatically."
+	]
+	quest.4B2ED97BEA0D74D3.title: "Train Tracks"
+	quest.4CC768AC355A6703.quest_desc: [
+		"A Blaze Burner under a basin supplies the heat many recipes need. Find a Blaze in the Nether and right click it with an empty Blaze Burner to capture it."
+		""
+		"Feed it flammable items to keep it hot. A Blaze Cake makes it burn even hotter."
+	]
+	quest.4CC768AC355A6703.title: "Blaze Burner"
+	quest.4E90904BFB21493E.quest_desc: ["Copper ingots press into Copper Sheets, the material of plumbing: Fluid Pipes, Fluid Tanks and the Hose Pulley are made from them."]
+	quest.4E90904BFB21493E.title: "Copper Sheets"
+	quest.4F9A91933C4AAD8D.quest_desc: [
+		"Cogwheels turn rotation around corners and change direction. A large cogwheel meshed with a small one doubles the speed and halves the strength, or the other way round."
+		""
+		"Try meshing two cogwheels on adjacent shafts and watch them reverse."
+	]
+	quest.4F9A91933C4AAD8D.title: "Cogwheels"
+	quest.519DC7EB567A6482.quest_desc: [
+		"The Bearing spins everything attached to its face as a contraption: windmills, drills, a rotating arm of farm equipment."
+		""
+		"Build on its face, glue the structure, and give the bearing rotation to assemble it."
+	]
+	quest.519DC7EB567A6482.title: "Mechanical Bearing"
+	quest.5228F2C9BD73B763.quest_desc: [
+		"Signals split the track into sections so more than one train can run safely. A Schedule tells a train where to go and when."
+		""
+		"Put a station at each stop, then write a schedule that visits them in turn."
+	]
+	quest.5228F2C9BD73B763.title: "Signals and Schedules"
+	quest.532780D9DB293403.quest_desc: [
+		"Mix copper and zinc ingots in a heated basin to make brass. Press it into sheets."
+		""
+		"Brass opens a new tier of machines."
+	]
+	quest.532780D9DB293403.title: "Brass"
+	quest.5558C3CA300D1A6A.quest_desc: ["Gold ingots press into Golden Sheets. Engineer's Goggles and the Steam Engine need one each, the Wrench takes three, and Precision Mechanisms are built on them."]
+	quest.5558C3CA300D1A6A.title: "Golden Sheets"
+	quest.55625BFA5DD44551.quest_desc: [
+		"Pipes move liquids. A Mechanical Pump pushes fluid through a pipe in the direction you set."
+		""
+		"Fluid Tanks store liquid and can be stacked into bigger ones."
+	]
+	quest.55625BFA5DD44551.title: "Fluid Pipes"
+	quest.56FB461130AF17D7.quest_desc: [
+		"Launch your home-grown vegetables at enemies. It fires suitable items from your inventory, and different crops hit differently."
+		""
+		"With a Backtank on, it runs on air instead of durability."
+	]
+	quest.56FB461130AF17D7.title: "Potato Cannon"
+	quest.5714EBDF3126946C.quest_desc: [
+		"Almost everything in Create starts here. Combine andesite with an iron nugget (or a zinc nugget) to craft Andesite Alloy."
+		""
+		"Craft two now, enough for your first Shafts. You will use it constantly."
+	]
+	quest.5714EBDF3126946C.title: "Andesite Alloy"
+	quest.5B47D4A21842E145.quest_desc: [
+		"With the station in Assembly Mode, use Train Casing on the track to place bogeys (click again to change their design). Build your train on top and Super Glue it together."
+		""
+		"Every train needs Train Controls on board; a second set lets it leave stations in both directions. Confirm assembly in the station menu, then take it for a ride and tick the box."
+		""
+		"Trains run faster if they find fuel in a chest or barrel on board."
+	]
+	quest.5B47D4A21842E145.title: "Your First Train"
+	quest.5C5A59FC97B804A8.quest_desc: [
+		"Create 6 adds a logistics network. A Stock Link on a vault joins it, a Stock Ticker orders from it, and Packagers wrap items into Packages for delivery."
+		""
+		"Factory Gauges let machines request their own supplies."
+	]
+	quest.5C5A59FC97B804A8.title: "Packages and Logistics"
+	quest.5CA9836B85D5A334.quest_desc: [
+		"Two Crushing Wheels placed side by side crush ore into more crushed ore than a furnace could ever give you."
+		""
+		"Make them spin into each other, then drop items in the top."
+	]
+	quest.5CA9836B85D5A334.title: "Crushing Wheels"
+	quest.5F71DBB1A5D94585.quest_desc: [
+		"The gate to the advanced machines. It needs a sequenced assembly: a gold sheet on a belt passes under deployers and a press in a set order."
+		""
+		"Look up its recipe (R in your recipe viewer) to see each step."
+	]
+	quest.5F71DBB1A5D94585.title: "Precision Mechanism"
+	quest.606D7598F3CB0BAC.quest_desc: ["Right click a log with a copper ingot to make Copper Casing, the frame for fluid machines like the Spout, Item Drain and Hose Pulley."]
+	quest.606D7598F3CB0BAC.title: "Copper Casing"
+	quest.65568FD704BF8034.quest_desc: [
+		"Create is a mod about building machines out of spinning shafts, belts and pipes."
+		""
+		"Three habits will carry you: hold W over any item to open its Ponder (a short animated lesson), press R over any item in your recipe viewer (JEI or EMI) to see how it is made, and wear Engineer's Goggles to read what a machine is doing."
+		""
+		"Click the checkmark when you are ready to start."
+	]
+	quest.65568FD704BF8034.title: "Welcome to Create"
+	quest.68665C3847876EA4.quest_desc: [
+		"Select a track, then place a Coupler nearby. It couples and decouples trains without taking them apart."
+		""
+		"Scroll with a wrench to set the gap, and click with a wrench to choose couple, decouple or both. Power it to act."
+	]
+	quest.68665C3847876EA4.title: "Train Coupler"
+	quest.6A7A863777ED7392.quest_desc: [
+		"Vaults are huge storage blocks and they connect, unlike chests. Use one as the heart of a base."
+		""
+		"Pair them with funnels and arms for automatic sorting."
+	]
+	quest.6A7A863777ED7392.title: "Item Vaults"
+	quest.6B30A0EAE22BB188.quest_desc: [
+		"You need a power source. The Hand Crank is the simplest: hold right click to turn it one way, or sneak and hold right click to turn it the other."
+		""
+		"It is not automatic, but it is perfect for testing a build."
+	]
+	quest.6B30A0EAE22BB188.title: "Hand Crank"
+	quest.7022A5B074A327BA.quest_desc: [
+		"Connect two bases with track and run a scheduled train between them, loading and unloading cargo at each station."
+		""
+		"Send your farm output home without lifting a finger, then tick the box."
+	]
+	quest.7022A5B074A327BA.title: "Project: Cargo Train"
+	quest.707A1AE5256206AA.quest_desc: [
+		"Mount Harvesters and Ploughs on a moving contraption, a bearing arm or a piston sweep, and let it reap and till your fields."
+		""
+		"Harvesters replant as they go. Collect the drops with funnels or a chest on the contraption."
+	]
+	quest.707A1AE5256206AA.title: "Project: Crop Farm"
+	quest.717FA27DE13C70CF.quest_desc: [
+		"Steam is Create's big power source. Build a boiler from at least 4 Fluid Tanks, fill it with water, heat it from below, and attach Steam Engines to its sides."
+		""
+		"Blaze Burners raise the boiler's power level, and each level lets one more engine run at full strength. Bigger levels need more water, size and heat; goggles show the current level."
+	]
+	quest.717FA27DE13C70CF.title: "Steam Engine"
+	quest.723048BF1737D4ED.quest_desc: [
+		"A Deployer acts like a player: it places blocks, uses items, activates blocks, harvests and even attacks."
+		""
+		"Put one next to a depot and you can combine items automatically."
+	]
+	quest.723048BF1737D4ED.title: "Deployer"
+	quest.76D94F796AE6EC62.quest_desc: [
+		"Steam 'n' Rails adds more to Create trains: new track gauges, switches, couplers, semaphores and a whole set of locomotive building blocks."
+		""
+		"You will need a working Create train first. Click the checkmark to start."
+	]
+	quest.76D94F796AE6EC62.title: "Steam 'n' Rails"
+	quest.77255D3C2EA07E44.quest_desc: [
+		"Goggles let you see speed and stress on any component you look at, and the Speedometer and Stressometer show them on a dial."
+		""
+		"If a machine will not move, the goggles will tell you why: usually overstress."
+	]
+	quest.77255D3C2EA07E44.title: "Engineer's Goggles"
+	quest.7B01010300010000.quest_desc: [
+		"Every world begins the same way: bare hands against a tree."
+		""
+		"Break a few logs to get started. You will need far more than this"
+		"before long, so find a forest you like."
+	]
+	quest.7B01010300010000.quest_subtitle: "Everything starts here"
+	quest.7B01010300010000.title: "Punch a Tree"
+	quest.7B01010300020000.quest_desc: [
+		"Four planks and you have a proper workbench."
+		""
+		"The 2x2 grid in your inventory will only take you so far."
+	]
+	quest.7B01010300020000.quest_subtitle: "Craft a crafting table"
+	quest.7B01010300020000.title: "A Place to Work"
+	quest.7B01010300030000.quest_desc: [
+		"Wood is a means to an end. That end is stone."
+		""
+		"Wooden tools are miserable, but they are the only thing standing"
+		"between you and every other tool in the game."
+	]
+	quest.7B01010300030000.quest_subtitle: "Craft a wooden pickaxe"
+	quest.7B01010300030000.title: "First Tools"
+	quest.7B01010300040000.quest_desc: [
+		"Stone tools last four times longer than wooden ones and cost"
+		"essentially nothing. There is never a reason to skip this step."
+	]
+	quest.7B01010300040000.quest_subtitle: "Gather cobblestone"
+	quest.7B01010300040000.title: "The Stone Age"
+	quest.7B01010300050000.quest_desc: [
+		"Light is the difference between a mine and a grave."
+		""
+		"Place them as you dig. A tunnel you cannot see your way out of"
+		"is a tunnel you should not have dug."
+	]
+	quest.7B01010300050000.quest_subtitle: "Craft torches"
+	quest.7B01010300050000.title: "Hold Back the Dark"
+	quest.7B01010300060000.quest_desc: [
+		"Iron is the real beginning of the game. Tools, armour, buckets,"
+		"hoppers, rails, anvils -- almost everything worth building runs"
+		"through it."
+		""
+		"Find it deep, or in the walls of any cave."
+	]
+	quest.7B01010300060000.quest_subtitle: "Smelt your first iron"
+	quest.7B01010300060000.title: "The Iron Age"
+	quest.7B01010300070000.quest_desc: [
+		"Eight cobblestone in a ring. It smelts ore, cooks food, and turns"
+		"sand into glass."
+	]
+	quest.7B01010300070000.quest_subtitle: "Craft a furnace"
+	quest.7B01010300070000.title: "Fire and Stone"
+	quest.7B01010300080000.quest_desc: [
+		"Hunger drains as you sprint, jump and mine. Let it empty and you"
+		"stop regenerating -- and then it gets worse."
+		""
+		"Cooked food restores far more than raw. Always cook it."
+	]
+	quest.7B01010300080000.quest_subtitle: "Cook a meal"
+	quest.7B01010300080000.title: "Something to Eat"
+	quest.7B01010300090000.quest_desc: [
+		"A bed skips the night and, more importantly, sets your spawn."
+		""
+		"Sleep before you have somewhere safe to wake up and you will"
+		"learn this lesson the hard way."
+	]
+	quest.7B01010300090000.quest_subtitle: "Craft a bed"
+	quest.7B01010300090000.title: "Somewhere to Sleep"
+	quest.7B010103000A0000.quest_desc: [
+		"A shield blocks skeleton arrows, creeper blasts and most melee."
+		""
+		"It costs six planks and one iron ingot, and it will save your life"
+		"more often than any sword you craft."
+	]
+	quest.7B010103000A0000.quest_subtitle: "Craft a shield"
+	quest.7B010103000A0000.title: "Something to Hide Behind"
+	quest.7B02010300010000.quest_desc: [
+		"A mine without light is a mine full of things you cannot see."
+		""
+		"Bring more torches than you think you need. You will place them all."
+	]
+	quest.7B02010300010000.quest_subtitle: "Craft torches before you dig"
+	quest.7B02010300010000.title: "Into the Dark"
+	quest.7B02010300020000.quest_desc: [
+		"Coal is fuel, light and the first thing you will find in any cave."
+		""
+		"A single seam can hold enough to keep a furnace running for hours."
+	]
+	quest.7B02010300020000.quest_subtitle: "Gather coal"
+	quest.7B02010300020000.title: "Coal Seam"
+	quest.7B02010300030000.quest_desc: [
+		"Iron runs through almost everything you will build."
+		""
+		"It generates at every depth, but the richest veins sit far below."
+	]
+	quest.7B02010300030000.quest_subtitle: "Gather iron"
+	quest.7B02010300030000.title: "Iron Vein"
+	quest.7B02010300040000.quest_desc: [
+		"Copper is common, generous, and slowly turns green."
+		""
+		"Wax it if you want it to stay the colour you laid it."
+	]
+	quest.7B02010300040000.quest_subtitle: "Gather copper"
+	quest.7B02010300040000.title: "Copper Deposits"
+	quest.7B02010300050000.quest_desc: [
+		"Stone will not touch gold, redstone, diamond or emerald."
+		""
+		"Iron opens all of it."
+	]
+	quest.7B02010300050000.quest_subtitle: "Craft an iron pickaxe"
+	quest.7B02010300050000.title: "A Better Pick"
+	quest.7B02010300060000.quest_desc: [
+		"Gold makes terrible tools and excellent everything else."
+		""
+		"Powered rails, clocks, golden apples -- and the Nether runs on it."
+	]
+	quest.7B02010300060000.quest_subtitle: "Gather gold"
+	quest.7B02010300060000.title: "Gold Rush"
+	quest.7B02010300070000.quest_desc: [
+		"The dust that makes the game a machine."
+		""
+		"Found deep, and always in quantity once you find it at all."
+	]
+	quest.7B02010300070000.quest_subtitle: "Gather redstone"
+	quest.7B02010300070000.title: "Redstone Dust"
+	quest.7B02010300080000.quest_desc: [
+		"Blue dye, and the currency of the enchanting table."
+		""
+		"Every enchantment costs lapis. Stockpile more than feels sensible."
+	]
+	quest.7B02010300080000.quest_subtitle: "Gather lapis"
+	quest.7B02010300080000.title: "Lapis Lazuli"
+	quest.7B02010300090000.quest_desc: [
+		"A hollow ball of purple crystal, buried at random."
+		""
+		"Break the clusters only when fully grown, and only with a pickaxe."
+	]
+	quest.7B02010300090000.quest_subtitle: "Harvest amethyst"
+	quest.7B02010300090000.title: "Amethyst Geode"
+	quest.7B020103000A0000.quest_desc: [
+		"Deep, rare, and worth every hour spent in the dark."
+		""
+		"They sit near bedrock. Bring an iron pickaxe and a lot of torches."
+	]
+	quest.7B020103000A0000.quest_subtitle: "Find diamonds"
+	quest.7B020103000A0000.title: "Diamonds at Last"
+	quest.7B020103000B0000.quest_desc: [
+		"The only tool that will break obsidian."
+		""
+		"Which means it is the only thing standing between you and the Nether."
+	]
+	quest.7B020103000B0000.quest_subtitle: "Craft a diamond pickaxe"
+	quest.7B020103000B0000.title: "The Best Pick"
+	quest.7B020103000C0000.quest_desc: [
+		"Hauling ore on foot gets old around the fourth trip."
+		""
+		"Powered rails need gold, which is why this waited for the gold rush."
+	]
+	quest.7B020103000C0000.quest_subtitle: "Build a mine railway"
+	quest.7B020103000C0000.title: "Rails and Carts"
+	quest.7B020103000D0000.quest_desc: [
+		"Everything here branches. Follow whichever ore you care about and"
+		"ignore the rest -- nothing is gated behind anything else."
+		""
+		"Bring more torches than you think you need. That part is not optional."
+	]
+	quest.7B020103000D0000.quest_subtitle: "How to read this chapter"
+	quest.7B020103000D0000.title: "Before You Dig"
+	quest.7B020103000E0000.quest_desc: [
+		"Far below, in the sculk. Do not step on it and do not stay long."
+		""
+		"The reward is worth one careful visit."
+	]
+	quest.7B020103000E0000.quest_subtitle: "Find an ancient city"
+	quest.7B020103000E0000.title: "The Deep Dark"
+	quest.7B020103000F0000.quest_desc: [
+		"Not mine it -- just look at it, in the wall, where it generated."
+		""
+		"The moment every cave trip is chasing."
+	]
+	quest.7B020103000F0000.quest_subtitle: "Lay eyes on diamond ore"
+	quest.7B020103000F0000.title: "Spot the Vein"
+	quest.7B03010300010000.quest_desc: [
+		"Tilled soil beside water grows almost anything."
+		""
+		"A hoe is two sticks and two of nearly any hard material."
+	]
+	quest.7B03010300010000.quest_subtitle: "Craft a hoe"
+	quest.7B03010300010000.title: "Break Ground"
+	quest.7B03010300020000.quest_desc: [
+		"Wheat feeds you, breeds your animals, and stores indefinitely."
+		""
+		"Harvest only when the tops turn brown, or you lose the yield."
+	]
+	quest.7B03010300020000.quest_subtitle: "Harvest wheat"
+	quest.7B03010300020000.title: "Golden Fields"
+	quest.7B03010300030000.quest_desc: [
+		"Three wheat, no fuel, no cooking. The most efficient food in the game"
+		"for the effort involved."
+	]
+	quest.7B03010300030000.quest_subtitle: "Bake bread"
+	quest.7B03010300030000.title: "Daily Bread"
+	quest.7B03010300040000.quest_desc: [
+		"Both come from village farms or the occasional lucky zombie drop."
+		""
+		"Potatoes yield more per plant; carrots make golden carrots later."
+	]
+	quest.7B03010300040000.quest_subtitle: "Grow carrots and potatoes"
+	quest.7B03010300040000.title: "Roots"
+	quest.7B03010300050000.quest_desc: [
+		"Unremarkable food, excellent red dye, and beetroot soup exists."
+		""
+		"Seeds come from village farms and pillager outposts."
+	]
+	quest.7B03010300050000.quest_subtitle: "Grow beetroot"
+	quest.7B03010300050000.title: "Beetroot"
+	quest.7B03010300060000.quest_desc: [
+		"Paper, books, sugar, and eventually every map and bookshelf you own."
+		""
+		"It only grows on sand or dirt with water alongside."
+	]
+	quest.7B03010300060000.quest_subtitle: "Harvest sugar cane"
+	quest.7B03010300060000.title: "Sweet Reeds"
+	quest.7B03010300070000.quest_desc: [
+		"Stem crops need an empty block beside them to fruit into."
+		""
+		"Leave room, or they will sit there forever looking healthy."
+	]
+	quest.7B03010300070000.quest_subtitle: "Grow the big ones"
+	quest.7B03010300070000.title: "Melons and Pumpkins"
+	quest.7B03010300080000.quest_desc: [
+		"Animals follow the food they breed on: wheat for cows and sheep,"
+		"carrots for pigs, seeds for chickens."
+		""
+		"A lead saves you walking backwards across the entire map."
+	]
+	quest.7B03010300080000.quest_subtitle: "Craft a lead"
+	quest.7B03010300080000.title: "Livestock"
+	quest.7B03010300090000.quest_desc: [
+		"Steak restores more hunger than anything else you can farm reliably."
+		""
+		"Breed the herd, never eat the last two."
+	]
+	quest.7B03010300090000.quest_subtitle: "Cook a full plate"
+	quest.7B03010300090000.title: "A Proper Meal"
+	quest.7B030103000A0000.quest_desc: [
+		"The best saturation in the game, and the base of night vision."
+		""
+		"Eight gold nuggets each -- expensive, but it lasts."
+	]
+	quest.7B030103000A0000.quest_subtitle: "Craft a golden carrot"
+	quest.7B030103000A0000.title: "Golden Carrot"
+	quest.7B030103000B0000.quest_desc: [
+		"Milk, sugar, wheat and eggs -- one of everything the farm makes."
+		""
+		"It cannot be picked back up, so place it where you mean it."
+	]
+	quest.7B030103000B0000.quest_subtitle: "Bake a cake"
+	quest.7B030103000B0000.title: "Cake Day"
+	quest.7B030103000C0000.quest_desc: [
+		"A composter turns surplus crops back into growth."
+		""
+		"Feed it everything you cannot eat."
+	]
+	quest.7B030103000C0000.quest_subtitle: "Build a composter"
+	quest.7B030103000C0000.title: "Bone Meal"
+	quest.7B030103000D0000.quest_desc: [
+		"Crops, animals and the food worth cooking."
+		""
+		"Tilled soil next to water stays hydrated, and hydrated soil grows"
+		"noticeably faster. Plan the field around the water, not the other"
+		"way round."
+	]
+	quest.7B030103000D0000.quest_subtitle: "How to read this chapter"
+	quest.7B030103000D0000.title: "Before You Plant"
+	quest.7B030103000E0000.quest_desc: [
+		"Flat, well-lit and full of animals."
+		""
+		"The easiest place in the game to start a farm."
+	]
+	quest.7B030103000E0000.quest_subtitle: "Stand in a plains biome"
+	quest.7B030103000E0000.title: "Open Country"
+	quest.7B030103000F0000.quest_desc: [
+		"Ten pairs fed and paired off."
+		""
+		"A herd you breed is a herd that never runs out."
+	]
+	quest.7B030103000F0000.quest_subtitle: "Breed animals"
+	quest.7B030103000F0000.title: "The Herd"
+	quest.7B04010300010000.quest_desc: [
+		"Water onto lava, and a diamond pickaxe to collect it."
+		""
+		"Ten blocks makes a portal. Bring more; you will want a spare."
+	]
+	quest.7B04010300010000.quest_subtitle: "Gather obsidian"
+	quest.7B04010300010000.title: "Hard Stone"
+	quest.7B04010300020000.quest_desc: [
+		"One iron, one flint."
+		""
+		"Flint comes from gravel, eventually and grudgingly."
+	]
+	quest.7B04010300020000.quest_subtitle: "Craft flint and steel"
+	quest.7B04010300020000.title: "Strike a Light"
+	quest.7B04010300030000.quest_desc: [
+		"Light the frame and step through."
+		""
+		"Leave your good armour at home the first time. Everything here"
+		"is on fire, and some of it flies."
+	]
+	quest.7B04010300030000.quest_subtitle: "Enter the Nether"
+	quest.7B04010300030000.title: "Through the Portal"
+	quest.7B04010300040000.quest_desc: [
+		"The most common ore down here, and the one redstone comparators"
+		"and observers are built from."
+	]
+	quest.7B04010300040000.quest_subtitle: "Mine quartz"
+	quest.7B04010300040000.title: "Nether Quartz"
+	quest.7B04010300050000.quest_desc: [
+		"It grows on ceilings, usually above lava, always just out of reach."
+		""
+		"Silk touch keeps the block; anything else gives you dust."
+	]
+	quest.7B04010300050000.quest_subtitle: "Harvest glowstone"
+	quest.7B04010300050000.title: "Glowstone"
+	quest.7B04010300060000.quest_desc: [
+		"Blazes spawn in fortresses and shoot fire in threes."
+		""
+		"Their rods are the only source of blaze powder, which means the only"
+		"route to brewing and to the End."
+	]
+	quest.7B04010300060000.quest_subtitle: "Defeat blazes"
+	quest.7B04010300060000.title: "Blaze Rods"
+	quest.7B04010300070000.quest_desc: [
+		"It grows in fortress stairwells on soul sand."
+		""
+		"Take the soul sand too. Every potion worth brewing starts here."
+	]
+	quest.7B04010300070000.quest_subtitle: "Find nether wart"
+	quest.7B04010300070000.title: "Nether Wart"
+	quest.7B04010300080000.quest_desc: [
+		"Enormous, floating, and audible from much too far away."
+		""
+		"Their fireballs can be hit back."
+	]
+	quest.7B04010300080000.quest_subtitle: "Bring down a ghast"
+	quest.7B04010300080000.title: "Ghast Tears"
+	quest.7B04010300090000.quest_desc: [
+		"Magma cubes split when killed, exactly like slimes."
+		""
+		"Blaze powder plus slimeball also works, if you have the slimes."
+	]
+	quest.7B04010300090000.quest_subtitle: "Gather magma cream"
+	quest.7B04010300090000.title: "Magma Cream"
+	quest.7B040103000A0000.quest_desc: [
+		"It never touches air, so you will not spot it in a cave."
+		""
+		"Dig a long tunnel at y-level 15, or use beds. Carefully."
+	]
+	quest.7B040103000A0000.quest_subtitle: "Find ancient debris"
+	quest.7B040103000A0000.title: "Ancient Debris"
+	quest.7B040103000B0000.quest_desc: [
+		"Four scrap, four gold, one smithing table."
+		""
+		"It never burns, and it floats in lava -- which is the real reason"
+		"to carry it."
+	]
+	quest.7B040103000B0000.quest_subtitle: "Forge a netherite ingot"
+	quest.7B040103000B0000.title: "Netherite"
+	quest.7B040103000C0000.quest_desc: [
+		"Everything here is on fire, most of it is hostile, and the ceiling"
+		"has lava on top of it."
+		""
+		"Take gold armour if you plan to walk past piglins, take a bed you"
+		"will not sleep in for nothing, and never dig straight up."
+	]
+	quest.7B040103000C0000.quest_subtitle: "Read this first"
+	quest.7B040103000C0000.title: "Before You Go"
+	quest.7B040103000D0000.quest_desc: [
+		"Blazes, wither skeletons and nether wart all live here."
+		""
+		"Fortresses run in strips along the z axis -- travel sideways, not"
+		"in circles."
+	]
+	quest.7B040103000D0000.quest_subtitle: "Locate a nether fortress"
+	quest.7B040103000D0000.title: "Find the Fortress"
+	quest.7B040103000E0000.quest_desc: [
+		"Hoglins, huge fungi, and the only wood down here."
+		""
+		"Warped forests are the safe ones. This is not that."
+	]
+	quest.7B040103000E0000.quest_subtitle: "Visit a crimson forest"
+	quest.7B040103000E0000.title: "Crimson Forest"
+	quest.7B05010300010000.quest_desc: [
+		"Endermen drop them, and endermen are everywhere at night."
+		""
+		"Do not look at their faces. Or do, and bring a boat."
+	]
+	quest.7B05010300010000.quest_subtitle: "Collect ender pearls"
+	quest.7B05010300010000.title: "Ender Pearls"
+	quest.7B05010300020000.quest_desc: [
+		"Pearl plus blaze powder."
+		""
+		"Thrown, they point toward the nearest stronghold. Roughly one in five"
+		"shatters, so make more than twelve."
+	]
+	quest.7B05010300020000.quest_subtitle: "Craft eyes of ender"
+	quest.7B05010300020000.title: "Eyes of Ender"
+	quest.7B05010300030000.quest_desc: [
+		"The portal room sits under a stronghold, silverfish and all."
+		""
+		"Fill every frame, and take a bed you will not get to use."
+	]
+	quest.7B05010300030000.quest_subtitle: "Enter the End"
+	quest.7B05010300030000.title: "Into the End"
+	quest.7B05010300040000.quest_desc: [
+		"Break the crystals first -- the caged ones need a bow or a well-thrown"
+		"pearl. Then fight it on the ground."
+		""
+		"Bring more blocks than weapons."
+	]
+	quest.7B05010300040000.quest_subtitle: "Defeat the ender dragon"
+	quest.7B05010300040000.title: "Slay the Dragon"
+	quest.7B05010300050000.quest_desc: [
+		"It teleports when you hit it. Every single time."
+		""
+		"Piston, or torch under it. There is only ever one."
+	]
+	quest.7B05010300050000.quest_subtitle: "Claim the dragon egg"
+	quest.7B05010300050000.title: "The Egg"
+	quest.7B05010300060000.quest_desc: [
+		"Catch the purple cloud in an empty bottle during the fight."
+		""
+		"It is the only way to make a potion lingering."
+	]
+	quest.7B05010300060000.quest_subtitle: "Bottle dragon's breath"
+	quest.7B05010300060000.title: "Dragon's Breath"
+	quest.7B05010300070000.quest_desc: [
+		"Past the main island, across a thousand blocks of nothing."
+		""
+		"Take the gateway. Take a lot of food."
+	]
+	quest.7B05010300070000.quest_subtitle: "Reach an end city"
+	quest.7B05010300070000.title: "End Cities"
+	quest.7B05010300080000.quest_desc: [
+		"One per end ship, hanging in the stern behind a shulker."
+		""
+		"Nothing about the game feels the same afterwards."
+	]
+	quest.7B05010300080000.quest_subtitle: "Find an elytra"
+	quest.7B05010300080000.title: "Wings"
+	quest.7B05010300090000.quest_desc: [
+		"Two shells and a chest make a box that keeps its contents when broken."
+		""
+		"The single best storage item in the game."
+	]
+	quest.7B05010300090000.quest_subtitle: "Gather shulker shells"
+	quest.7B05010300090000.title: "Shulker Shells"
+	quest.7B050103000A0000.quest_desc: [
+		"Eating one teleports you somewhere within eight blocks."
+		""
+		"Cooked, it becomes popped chorus fruit, and then purpur."
+	]
+	quest.7B050103000A0000.quest_subtitle: "Harvest chorus fruit"
+	quest.7B050103000A0000.title: "Chorus Fruit"
+	quest.7B050103000B0000.quest_desc: [
+		"There is no coming back without a portal or a very long fall."
+		""
+		"Bring blocks, a bow, and something to eat. Leave anything you"
+		"would hate to lose in a chest at home."
+	]
+	quest.7B050103000B0000.quest_subtitle: "Read this first"
+	quest.7B050103000B0000.title: "Before You Jump"
+	quest.7B050103000C0000.quest_desc: [
+		"Out past the main island, across the void."
+		""
+		"Take the gateway -- it saves a very long flight."
+	]
+	quest.7B050103000C0000.quest_subtitle: "Locate an end city"
+	quest.7B050103000C0000.title: "Find a City"
+	quest.7B050103000D0000.quest_desc: [
+		"The game's actual credits roll after this one."
+		""
+		"Everything past it is your own idea."
+	]
+	quest.7B050103000D0000.quest_subtitle: "Earn the dragon advancement"
+	quest.7B050103000D0000.title: "Free the End"
+	quest.7B06010300010000.quest_desc: [
+		"The default texture of everything that is meant to look deliberate."
+		""
+		"Smelt cobblestone, then craft four at a time."
+	]
+	quest.7B06010300010000.quest_subtitle: "Craft stone bricks"
+	quest.7B06010300010000.title: "Cut Stone"
+	quest.7B06010300020000.quest_desc: [
+		"Sand and fuel. A stack of glass changes a build more than any"
+		"other single material."
+	]
+	quest.7B06010300020000.quest_subtitle: "Smelt glass"
+	quest.7B06010300020000.title: "Glassworks"
+	quest.7B06010300030000.quest_desc: [
+		"Clay, smelted. Muted, warm, and dyeable into sixteen shades that"
+		"actually sit well beside each other."
+	]
+	quest.7B06010300030000.quest_subtitle: "Gather terracotta"
+	quest.7B06010300030000.title: "Terracotta"
+	quest.7B06010300040000.quest_desc: [
+		"Powder plus water. The only genuinely saturated colours in the game."
+		""
+		"Mind that the powder falls."
+	]
+	quest.7B06010300040000.quest_subtitle: "Make concrete"
+	quest.7B06010300040000.title: "Concrete"
+	quest.7B06010300050000.quest_desc: [
+		"Sheep can be dyed and then sheared repeatedly, which is far cheaper"
+		"than dyeing the wool itself."
+	]
+	quest.7B06010300050000.quest_subtitle: "Dye some wool"
+	quest.7B06010300050000.title: "Dyed Wool"
+	quest.7B06010300060000.quest_desc: [
+		"Six wool and a stick, then as many dye layers as you have patience for."
+		""
+		"Copy a finished one onto blanks to make a set."
+	]
+	quest.7B06010300060000.quest_subtitle: "Craft a banner"
+	quest.7B06010300060000.title: "Banners"
+	quest.7B06010300070000.quest_desc: [
+		"Eight sticks and a leather. The difference between a chest room"
+		"and a chest room you can actually navigate."
+	]
+	quest.7B06010300070000.quest_subtitle: "Craft item frames"
+	quest.7B06010300070000.title: "Item Frames"
+	quest.7B06010300080000.quest_desc: [
+		"Torch, eight iron nuggets. They hang from ceilings, which torches"
+		"have never managed."
+	]
+	quest.7B06010300080000.quest_subtitle: "Craft lanterns"
+	quest.7B06010300080000.title: "Lanterns"
+	quest.7B06010300090000.quest_desc: [
+		"Six planks and three books each, and every book is three paper"
+		"and a leather."
+		""
+		"Expensive, and the room always looks better for it."
+	]
+	quest.7B06010300090000.quest_subtitle: "Craft bookshelves"
+	quest.7B06010300090000.title: "Bookshelves"
+	quest.7B060103000A0000.quest_desc: [
+		"The size depends entirely on the blank wall you offer it."
+		""
+		"Frame the space first, then place."
+	]
+	quest.7B060103000A0000.quest_subtitle: "Hang paintings"
+	quest.7B060103000A0000.title: "Paintings"
+	quest.7B060103000B0000.quest_desc: [
+		"Nothing here is required for anything. It is a materials list for"
+		"the part of the game with no objective."
+		""
+		"Gather a stack of each and the builds get easier."
+	]
+	quest.7B060103000B0000.quest_subtitle: "How to read this chapter"
+	quest.7B060103000B0000.title: "Before You Build"
+	quest.7B060103000C0000.quest_desc: [
+		"A wall of these changes a room more than any other single block."
+		""
+		"Stand and look at one you have placed."
+	]
+	quest.7B060103000C0000.quest_subtitle: "Look at a bookshelf"
+	quest.7B060103000C0000.title: "Study the Craft"
+	quest.7B060103000D0000.quest_desc: [
+		"An hour of play time."
+		""
+		"Building is the part nobody finishes, and that is the point."
+	]
+	quest.7B060103000D0000.quest_subtitle: "Put the hours in"
+	quest.7B060103000D0000.title: "Time Served"
+	quest.7B07010300010000.quest_desc: [
+		"Fifteen bookshelves in a ring around the table, one block of air"
+		"between, and the altar reaches level thirty."
+		""
+		"Anything less and you are wasting lapis."
+	]
+	quest.7B07010300010000.quest_subtitle: "Craft bookshelves"
+	quest.7B07010300010000.title: "A Library"
+	quest.7B07010300020000.quest_desc: [
+		"Obsidian, diamonds and a book."
+		""
+		"The writing on top is decorative. Mostly."
+	]
+	quest.7B07010300020000.quest_subtitle: "Craft an enchanting table"
+	quest.7B07010300020000.title: "The Table"
+	quest.7B07010300030000.quest_desc: [
+		"Three per enchantment, and you will re-roll more often than you expect."
+		""
+		"Thirty-two is a start, not a stockpile."
+	]
+	quest.7B07010300030000.quest_subtitle: "Stock up on lapis"
+	quest.7B07010300030000.title: "Lapis Supply"
+	quest.7B07010300040000.quest_desc: [
+		"Enchant books rather than tools. A bad roll on a book costs you"
+		"three lapis; a bad roll on a diamond pickaxe costs you the pickaxe."
+	]
+	quest.7B07010300040000.quest_subtitle: "Enchant a book"
+	quest.7B07010300040000.title: "First Enchantment"
+	quest.7B07010300050000.quest_desc: [
+		"Thirty-one iron ingots, and it wears out."
+		""
+		"Combine books before applying them -- the cost compounds fast."
+	]
+	quest.7B07010300050000.quest_subtitle: "Craft an anvil"
+	quest.7B07010300050000.title: "The Anvil"
+	quest.7B07010300060000.quest_desc: [
+		"Three cobblestone and a blaze rod."
+		""
+		"Which means brewing is gated behind the Nether, like everything else."
+	]
+	quest.7B07010300060000.quest_subtitle: "Craft a brewing stand"
+	quest.7B07010300060000.title: "Brewing Stand"
+	quest.7B07010300070000.quest_desc: [
+		"Every useful potion begins as an awkward potion, and every awkward"
+		"potion begins as nether wart."
+		""
+		"It grows on soul sand in any dimension."
+	]
+	quest.7B07010300070000.quest_subtitle: "Stock nether wart"
+	quest.7B07010300070000.title: "Nether Wart Farm"
+	quest.7B07010300080000.quest_desc: ["Brew three at once. There is never a reason to brew fewer."]
+	quest.7B07010300080000.quest_subtitle: "Gather glass bottles"
+	quest.7B07010300080000.title: "Bottles and Bases"
+	quest.7B07010300090000.quest_desc: [
+		"A melon slice and eight gold nuggets."
+		""
+		"Instant health, and it does the opposite to the undead."
+	]
+	quest.7B07010300090000.quest_subtitle: "Gather glistering melon"
+	quest.7B07010300090000.title: "Potion of Healing"
+	quest.7B070103000A0000.quest_desc: [
+		"Blaze powder is both the fuel for the stand and the ingredient"
+		"for strength."
+		""
+		"Bring back more rods than you think you need."
+	]
+	quest.7B070103000A0000.quest_subtitle: "Gather blaze powder"
+	quest.7B070103000A0000.title: "Potion of Strength"
+	quest.7B070103000B0000.quest_desc: [
+		"Fifteen bookshelves, one block of air between them and the table."
+		""
+		"Enchant books rather than tools, and combine books before you"
+		"apply them. The anvil cost compounds and it never comes back down."
+	]
+	quest.7B070103000B0000.quest_subtitle: "Read this first"
+	quest.7B070103000B0000.title: "Before You Enchant"
+	quest.7B070103000C0000.quest_desc: [
+		"Any enchantment, on anything, at any level."
+		""
+		"The lapis is the cheap part. The levels are not."
+	]
+	quest.7B070103000C0000.quest_subtitle: "Earn the enchanting advancement"
+	quest.7B070103000C0000.title: "First Spell"
+	quest.7B070103000D0000.quest_desc: [
+		"Thirty levels is the top of the enchanting table."
+		""
+		"Mining, smelting and killing all pay. Bottling it up pays best."
+	]
+	quest.7B070103000D0000.quest_subtitle: "Reach experience level 30"
+	quest.7B070103000D0000.title: "Hard Won"
+	quest.7B08010300010000.quest_desc: [
+		"This book is not written for one modpack. It is a library of"
+		"chapters, and the installer picked the ones that fit the mods"
+		"this pack actually has."
+		""
+		"Tick this off and the next quest appears."
+	]
+	quest.7B08010300010000.quest_subtitle: "Tick the box"
+	quest.7B08010300010000.title: "Welcome!"
+	quest.7B08010300020000.quest_desc: [
+		"Quests here branch instead of forming a single line. If one"
+		"asks for something you do not feel like getting, go around it"
+		"-- almost nothing is locked behind anything else."
+	]
+	quest.7B08010300020000.quest_subtitle: "Do quests in any order"
+	quest.7B08010300020000.title: "Branch, Don't March"
+	quest.7B08010300030000.quest_desc: [
+		"A finished quest shows a claimable reward -- click it to"
+		"collect. Most quests also roll a loot table."
+		""
+		"The tables come in five tiers, common through legendary, and"
+		"the tier scales with how deep into a chapter you are."
+	]
+	quest.7B08010300030000.quest_subtitle: "Click a completed quest"
+	quest.7B08010300030000.title: "Claiming Rewards"
+	quest.7B08010300040000.quest_desc: [
+		"Every chapter in the sidebar exists because the matching mod"
+		"is in this pack. A mod's add-ons do not get chapters of their"
+		"own: their quests appear inside the main chapter, in their"
+		"own cluster below the core tree."
+	]
+	quest.7B08010300040000.quest_subtitle: "Chapters match your mods"
+	quest.7B08010300040000.title: "A Book That Fits"
+	quest.7B08010300050000.quest_desc: [
+		"The Completionist chapter holds one quest per chapter in this"
+		"book. Each unlocks the moment you finish every quest in the"
+		"chapter it tracks -- tick it off and it pays out."
+	]
+	quest.7B08010300050000.quest_subtitle: "Free loot for finishing chapters"
+	quest.7B08010300050000.title: "The Completionist"
+	quest.7B08010300060000.quest_desc: [
+		"That is everything worth knowing."
+		""
+		"Close the book, punch a tree, and check back when you have"
+		"something to turn in."
+	]
+	quest.7B08010300060000.quest_subtitle: "Go play"
+	quest.7B08010300060000.title: "Go Play"
+	quest.7B09010301010000.quest_desc: [
+		"Every quest in Getting Started, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010301010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010301010000.title: "Getting Started"
+	quest.7B09010302010000.quest_desc: [
+		"Every quest in Mining \\& Caving, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010302010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010302010000.title: "Mining \\& Caving"
+	quest.7B09010303010000.quest_desc: [
+		"Every quest in Farming \\& Food, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010303010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010303010000.title: "Farming \\& Food"
+	quest.7B09010304010000.quest_desc: [
+		"Every quest in The Nether, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010304010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010304010000.title: "The Nether"
+	quest.7B09010305010000.quest_desc: [
+		"Every quest in The End, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010305010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010305010000.title: "The End"
+	quest.7B09010306010000.quest_desc: [
+		"Every quest in Building \\& Decoration, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010306010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010306010000.title: "Building \\& Decoration"
+	quest.7B09010307010000.quest_desc: [
+		"Every quest in Enchanting \\& Brewing, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010307010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010307010000.title: "Enchanting \\& Brewing"
+	quest.7B09010308010000.quest_desc: [
+		"Every quest in Welcome, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010308010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010308010000.title: "Welcome"
+	quest.7B09010320010000.quest_desc: [
+		"Every quest in Farmer's Delight, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010320010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010320010000.title: "Farmer's Delight"
+	quest.7B09010323010000.quest_desc: [
+		"Every quest in Sophisticated Storage, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010323010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010323010000.title: "Sophisticated Storage"
+	quest.7B0901032A010000.quest_desc: [
+		"Every quest in Applied Energistics 2, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B0901032A010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B0901032A010000.title: "Applied Energistics 2"
+	quest.7B0901032B010000.quest_desc: [
+		"Every quest in Sophisticated Backpacks, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B0901032B010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B0901032B010000.title: "Sophisticated Backpacks"
+	quest.7B0901032D010000.quest_desc: [
+		"Every quest in Tom's Simple Storage, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B0901032D010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B0901032D010000.title: "Tom's Simple Storage"
+	quest.7B09010330010000.quest_desc: [
+		"Every quest in Quality of Life, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010330010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010330010000.title: "Quality of Life"
+	quest.7B09010331010000.quest_desc: [
+		"Every quest in Mekanism, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B09010331010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B09010331010000.title: "Mekanism"
+	quest.7B0901033C010000.quest_desc: [
+		"Every quest in Supplementaries, finished."
+		""
+		"Unlocks the moment the chapter is done. Tick it off and"
+		"take the loot."
+	]
+	quest.7B0901033C010000.quest_subtitle: "Complete every quest in this chapter"
+	quest.7B0901033C010000.title: "Supplementaries"
+	quest.7B090103FFFF0000.quest_desc: [
+		"Every chapter, every quest."
+		""
+		"There is nothing left in this book to do. Well played."
+	]
+	quest.7B090103FFFF0000.quest_subtitle: "Complete every chapter"
+	quest.7B090103FFFF0000.title: "Master of the Book"
+	quest.7B20010300010000.quest_desc: [
+		"The knife is the tool the whole mod hangs off."
+		""
+		"It cuts meat into portions that go further, and it is the only way"
+		"to get several ingredients at all."
+	]
+	quest.7B20010300010000.quest_subtitle: "Craft a flint knife"
+	quest.7B20010300010000.title: "A Sharper Edge"
+	quest.7B20010300020000.quest_desc: [
+		"Place it down, put an item on it, and use a tool."
+		""
+		"Right-click with a knife to slice, an axe to strip, a shovel to"
+		"flatten. It works on far more than you would expect."
+	]
+	quest.7B20010300020000.quest_subtitle: "Craft a cutting board"
+	quest.7B20010300020000.title: "Something to Cut On"
+	quest.7B20010300030000.quest_desc: [
+		"Wild cabbages, tomatoes, onions and rice grow untended out in the"
+		"world, each in the biome that suits it."
+		""
+		"Break them for the seeds and they become farmable."
+	]
+	quest.7B20010300030000.quest_subtitle: "Find wild crops"
+	quest.7B20010300030000.title: "Wild Things"
+	quest.7B20010300040000.quest_desc: [
+		"Soups and stews, cooked over a heat source with a container in the"
+		"slot to serve them into."
+		""
+		"Put a bowl in, or you will make food you cannot pick up."
+	]
+	quest.7B20010300040000.quest_subtitle: "Craft a cooking pot"
+	quest.7B20010300040000.title: "The Cooking Pot"
+	quest.7B20010300050000.quest_desc: [
+		"Fast frying, and it can be picked up and carried while still hot."
+		""
+		"You can even cook straight out of your hand with it."
+	]
+	quest.7B20010300050000.quest_subtitle: "Craft a skillet"
+	quest.7B20010300050000.title: "The Skillet"
+	quest.7B20010300060000.quest_desc: [
+		"A heat source that cooks up to six things at once, and looks like"
+		"a kitchen rather than a furnace in the corner."
+	]
+	quest.7B20010300060000.quest_subtitle: "Build a stove"
+	quest.7B20010300060000.title: "Fire Beneath"
+	quest.7B20010300070000.quest_desc: [
+		"Compost rots down into rich soil, which grows crops faster and"
+		"never needs water nearby."
+		""
+		"It is the single best thing you can do to a farm."
+	]
+	quest.7B20010300070000.quest_subtitle: "Make organic compost"
+	quest.7B20010300070000.title: "Rich Soil"
+	quest.7B20010300080000.quest_desc: [
+		"Rice needs shallow water, like sugar cane but fussier."
+		""
+		"Onions grow anywhere and end up in nearly every recipe worth making."
+	]
+	quest.7B20010300080000.quest_subtitle: "Farm the new crops"
+	quest.7B20010300080000.title: "Onions and Rice"
+	quest.7B20010300090000.quest_desc: [
+		"Straw comes from threshing wheat on a cutting board."
+		""
+		"Rope climbs, ties up tomatoes, and hangs things from ceilings."
+	]
+	quest.7B20010300090000.quest_subtitle: "Gather building materials"
+	quest.7B20010300090000.title: "Straw and Rope"
+	quest.7B200103000A0000.quest_desc: [
+		"Any three vegetables and a bowl."
+		""
+		"Cooked meals give a Comfort effect that regenerates health for a"
+		"while after eating -- worth far more than the hunger points."
+	]
+	quest.7B200103000A0000.quest_subtitle: "Cook vegetable soup"
+	quest.7B200103000A0000.title: "First Stew"
+	quest.7B200103000B0000.quest_desc: [
+		"Bun, patty, cheese, lettuce. It takes a cow, a wheat farm and a"
+		"cabbage patch to build one sandwich."
+		""
+		"Worth it."
+	]
+	quest.7B200103000B0000.quest_subtitle: "Assemble a hamburger"
+	quest.7B200103000B0000.title: "A Proper Burger"
+	quest.7B200103000C0000.quest_desc: [
+		"Knives wear out like any tool, and you will use this one constantly."
+		""
+		"There is a netherite one too, if you get that far."
+	]
+	quest.7B200103000C0000.quest_subtitle: "Upgrade your knife"
+	quest.7B200103000C0000.title: "Better Knives"
+	quest.7B23010300010000.quest_desc: [
+		"A wooden barrel with room to grow."
+		""
+		"Every storage block here takes upgrades and can be tiered up in"
+		"place later, so nothing you build now is wasted."
+	]
+	quest.7B23010300010000.quest_subtitle: "Craft a storage barrel"
+	quest.7B23010300010000.title: "First Barrel"
+	quest.7B23010300020000.quest_desc: [
+		"The blank slate every upgrade starts from."
+		""
+		"Keep a few on hand; each one becomes a pickup, void, compacting"
+		"or stack upgrade."
+	]
+	quest.7B23010300020000.quest_subtitle: "Craft an upgrade base"
+	quest.7B23010300020000.title: "Upgrade Base"
+	quest.7B23010300030000.quest_desc: [
+		"Drop it in a storage block and every slot holds far more than"
+		"one stack."
+		""
+		"The cheapest way to make one barrel do the work of several."
+	]
+	quest.7B23010300030000.quest_subtitle: "Craft a stack upgrade tier 1"
+	quest.7B23010300030000.title: "Bigger Stacks"
+	quest.7B23010300040000.quest_desc: [
+		"The multiplier climbs again."
+		""
+		"Slot one of these in and a single barrel starts swallowing"
+		"entire inventories."
+	]
+	quest.7B23010300040000.quest_subtitle: "Craft a stack upgrade tier 2"
+	quest.7B23010300040000.title: "Bigger Still"
+	quest.7B23010300050000.quest_desc: [
+		"Another leap in slot depth."
+		""
+		"By now one upgraded barrel outclasses a whole wall of ordinary"
+		"chests."
+	]
+	quest.7B23010300050000.quest_subtitle: "Craft a stack upgrade tier 3"
+	quest.7B23010300050000.title: "Absurd Density"
+	quest.7B23010300060000.quest_desc: [
+		"Late-game density in a single slot."
+		""
+		"A barrel carrying this will hold a farm's entire output without"
+		"blinking."
+	]
+	quest.7B23010300060000.quest_subtitle: "Craft a stack upgrade tier 4"
+	quest.7B23010300060000.title: "Warehouse in a Box"
+	quest.7B23010300070000.quest_desc: [
+		"The first material tier."
+		""
+		"More slots than plain wood, and tier upgrades apply in place —"
+		"your contents never move."
+	]
+	quest.7B23010300070000.quest_subtitle: "Craft a copper chest"
+	quest.7B23010300070000.title: "Copper Tier"
+	quest.7B23010300080000.quest_desc: [
+		"More slots again, same footprint."
+		""
+		"The comfortable mid tier — cheap enough to make several, roomy"
+		"enough to matter."
+	]
+	quest.7B23010300080000.quest_subtitle: "Craft an iron chest"
+	quest.7B23010300080000.title: "Iron Tier"
+	quest.7B23010300090000.quest_desc: [
+		"The top of the material ladder."
+		""
+		"The most room a single chest can offer — pair it with stack"
+		"upgrades and it borders on bottomless."
+	]
+	quest.7B23010300090000.quest_subtitle: "Craft a netherite chest"
+	quest.7B23010300090000.title: "Netherite Tier"
+	quest.7B230103000A0000.quest_desc: [
+		"The storage collects nearby drops on its own."
+		""
+		"Park one under a farm's output and stop chasing items across"
+		"the floor."
+	]
+	quest.7B230103000A0000.quest_subtitle: "Craft a pickup upgrade"
+	quest.7B230103000A0000.title: "Self-Filling Chest"
+	quest.7B230103000B0000.quest_desc: [
+		"Overflow control for the stuff you have too much of."
+		""
+		"Once the filtered item is topped up, any extra coming in is"
+		"quietly destroyed."
+	]
+	quest.7B230103000B0000.quest_subtitle: "Craft a void upgrade"
+	quest.7B230103000B0000.title: "Overflow Control"
+	quest.7B230103000C0000.quest_desc: [
+		"Contents compress themselves — ingots into blocks, no crafting"
+		"table involved."
+		""
+		"Feed it raw resources and take out tidy blocks."
+	]
+	quest.7B230103000C0000.quest_subtitle: "Craft a compacting upgrade"
+	quest.7B230103000C0000.title: "Auto-Compactor"
+	quest.7B230103000D0000.quest_desc: [
+		"One block that speaks for every storage touching it."
+		""
+		"Insert and extract through the controller and items route to the"
+		"right chest; hoppers and pipes can target it too. Storage links"
+		"stretch the network to blocks that are not adjacent."
+	]
+	quest.7B230103000D0000.quest_subtitle: "Build a controller and storage link"
+	quest.7B230103000D0000.title: "Storage Controller"
+	quest.7B230103000E0000.quest_desc: [
+		"A barrel with a single big slot that holds one item in bulk."
+		""
+		"Perfect for the cobble, dirt and gravel that flood everything"
+		"else."
+	]
+	quest.7B230103000E0000.quest_subtitle: "Craft a limited barrel"
+	quest.7B230103000E0000.title: "Limited Barrel"
+	quest.7B2A010300010000.quest_desc: [
+		"The mineral the whole mod is built on."
+		""
+		"It generates underground, and once you have a budding quartz block"
+		"from a meteorite you can grow it indefinitely in water."
+	]
+	quest.7B2A010300010000.quest_subtitle: "Mine certus quartz"
+	quest.7B2A010300010000.title: "Certus Quartz"
+	quest.7B2A010300020000.quest_desc: [
+		"A charger and some power turns certus into charged certus."
+		""
+		"Twenty-two different recipes need it, so build the charger early"
+		"and keep it fed."
+	]
+	quest.7B2A010300020000.quest_subtitle: "Charge a crystal"
+	quest.7B2A010300020000.title: "Charged Certus"
+	quest.7B2A010300030000.quest_desc: [
+		"Charged certus, redstone and quartz, thrown into water."
+		""
+		"Fluix is what makes cable carry data rather than just exist."
+	]
+	quest.7B2A010300030000.quest_subtitle: "Make fluix crystals"
+	quest.7B2A010300030000.title: "Fluix"
+	quest.7B2A010300040000.quest_desc: [
+		"Quartz glass is used by twenty-one recipes -- more than anything"
+		"else in the mod."
+		""
+		"Make a lot. You will use all of it on cell housings."
+	]
+	quest.7B2A010300040000.quest_subtitle: "Grind quartz into dust"
+	quest.7B2A010300040000.title: "Dust and Glass"
+	quest.7B2A010300050000.quest_desc: ["Smelted from certus dust, and the base of every processor."]
+	quest.7B2A010300050000.quest_subtitle: "Smelt silicon"
+	quest.7B2A010300050000.title: "Silicon"
+	quest.7B2A010300060000.quest_desc: [
+		"Presses are not crafted. They sit in meteorites, in a mysterious"
+		"cube, buried anywhere on the surface or under it."
+		""
+		"Find one meteorite and you have the whole set for the rest of the"
+		"world. This is the real gate on AE2, not the materials."
+	]
+	quest.7B2A010300060000.quest_subtitle: "Recover processor presses"
+	quest.7B2A010300060000.title: "The Presses"
+	quest.7B2A010300070000.quest_desc: [
+		"Silicon plus the silicon press, in an inscriber."
+		""
+		"Every processor is a printed silicon plus a printed something else."
+	]
+	quest.7B2A010300070000.quest_subtitle: "Press silicon"
+	quest.7B2A010300070000.title: "Printed Silicon"
+	quest.7B2A010300080000.quest_desc: [
+		"Calculation, logic and engineering."
+		""
+		"Nothing in the rest of this chapter happens without them, and the"
+		"inscriber is slow, so print more than you need now."
+	]
+	quest.7B2A010300080000.quest_subtitle: "Print all three processors"
+	quest.7B2A010300080000.title: "Processors"
+	quest.7B2A010300090000.quest_desc: [
+		"Eight channels per cable."
+		""
+		"Quartz fibre passes power between networks without passing data --"
+		"the usual way to run a subnet."
+	]
+	quest.7B2A010300090000.quest_subtitle: "Craft glass cable"
+	quest.7B2A010300090000.title: "Fluix Cable"
+	quest.7B2A0103000A0000.quest_desc: [
+		"An acceptor converts outside power into AE. A cell buffers it."
+		""
+		"A network with no buffer browns out the moment you craft anything."
+	]
+	quest.7B2A0103000A0000.quest_subtitle: "Build an energy acceptor and cell"
+	quest.7B2A0103000A0000.title: "Power"
+	quest.7B2A0103000B0000.quest_desc: [
+		"Thirty-two channels per face, and the centre of everything."
+		""
+		"Controllers can be built into a block, but no two controllers may"
+		"touch unless they are part of the same structure."
+	]
+	quest.7B2A0103000B0000.quest_subtitle: "Build an ME controller"
+	quest.7B2A0103000B0000.title: "The Controller"
+	quest.7B2A0103000C0000.quest_desc: [
+		"A housing plus a cell component."
+		""
+		"Cells hold both a byte count and a type count -- a 1k cell fills up"
+		"on 63 different item types long before it runs out of space."
+	]
+	quest.7B2A0103000C0000.quest_subtitle: "Craft a housing and a cell"
+	quest.7B2A0103000C0000.title: "Storage Cells"
+	quest.7B2A0103000D0000.quest_desc: [
+		"Ten cell bays."
+		""
+		"This is the moment the network has somewhere to put things."
+	]
+	quest.7B2A0103000D0000.quest_subtitle: "Build an ME drive"
+	quest.7B2A0103000D0000.title: "The Drive"
+	quest.7B2A0103000E0000.quest_desc: ["The window into storage, and the payoff for all of the above."]
+	quest.7B2A0103000E0000.quest_subtitle: "Build a terminal"
+	quest.7B2A0103000E0000.title: "Terminal"
+	quest.7B2A0103000F0000.quest_desc: [
+		"An import bus pulls into the network, an export bus pushes out."
+		""
+		"Both take upgrade cards -- capacity, speed, fuzzy, redstone."
+	]
+	quest.7B2A0103000F0000.quest_subtitle: "Craft import and export buses"
+	quest.7B2A0103000F0000.title: "Buses"
+	quest.7B2A010300100000.quest_desc: [
+		"1k, 4k, 16k, 64k, then 256k."
+		""
+		"Each tier is built from the one below, so the first 256k cell costs"
+		"a great deal of quartz glass."
+	]
+	quest.7B2A010300100000.quest_subtitle: "Craft a 64k storage cell"
+	quest.7B2A010300100000.title: "Bigger Cells"
+	quest.7B2A010300110000.quest_desc: [
+		"A crafting CPU is a block of crafting units, at least one of which"
+		"is crafting storage."
+		""
+		"Storage sets how large a job it can plan; co-processors set how"
+		"fast it runs."
+	]
+	quest.7B2A010300110000.quest_subtitle: "Build a crafting unit and storage"
+	quest.7B2A010300110000.title: "Autocrafting"
+	quest.7B2A010300120000.quest_desc: [
+		"The pattern provider hands ingredients out; the assemblers craft."
+		""
+		"Surround one provider with six assemblers and it will keep all of"
+		"them busy."
+	]
+	quest.7B2A010300120000.quest_subtitle: "Build assemblers and providers"
+	quest.7B2A010300120000.title: "Assembly"
+	quest.7B2A010300130000.quest_desc: [
+		"The whole network, anywhere within range."
+		""
+		"Range grows with the number of access points, and each one wants"
+		"its own channel."
+	]
+	quest.7B2A010300130000.quest_subtitle: "Build wireless access"
+	quest.7B2A010300130000.title: "Wireless"
+	quest.7B2A010300140000.quest_desc: [
+		"A network is a controller, some cable, and devices touching that cable."
+		""
+		"Storage lives on cells in a drive. Everything is measured in channels:"
+		"each device uses one, and a controller supplies thirty-two per face."
+		"Run out and things stop working with no error."
+		""
+		"Dense cable carries thirty-two channels, normal cable carries eight."
+	]
+	quest.7B2A010300140000.quest_subtitle: "Read before you build"
+	quest.7B2A010300140000.title: "How AE2 Works"
+	quest.7B2B010300010000.quest_desc: [
+		"Storage you wear."
+		""
+		"It opens straight from your back, no placing needed, and takes"
+		"upgrades that change what it can do."
+	]
+	quest.7B2B010300010000.quest_subtitle: "Craft a backpack"
+	quest.7B2B010300010000.title: "Pack Mule No More"
+	quest.7B2B010300020000.quest_desc: [
+		"The blank slate every backpack upgrade starts from."
+		""
+		"Craft a few — each becomes a pickup, filter, feeding or stack"
+		"upgrade."
+	]
+	quest.7B2B010300020000.quest_subtitle: "Craft an upgrade base"
+	quest.7B2B010300020000.title: "Upgrade Base"
+	quest.7B2B010300030000.quest_desc: [
+		"Items you walk over go into the backpack instead of cluttering"
+		"your inventory."
+		""
+		"Mining trips come home tidy."
+	]
+	quest.7B2B010300030000.quest_subtitle: "Craft a pickup upgrade"
+	quest.7B2B010300030000.title: "Vacuum Straps"
+	quest.7B2B010300040000.quest_desc: [
+		"Why walk to your drops?"
+		""
+		"Nearby items are pulled toward you and swallowed by the pack"
+		"before they hit the ground twice."
+	]
+	quest.7B2B010300040000.quest_subtitle: "Craft a magnet upgrade"
+	quest.7B2B010300040000.title: "Magnet Upgrade"
+	quest.7B2B010300050000.quest_desc: [
+		"Decide exactly what the backpack accepts."
+		""
+		"Whitelist the ores, blacklist the junk — your other upgrades"
+		"respect the list."
+	]
+	quest.7B2B010300050000.quest_subtitle: "Craft a filter upgrade"
+	quest.7B2B010300050000.title: "Picky Pockets"
+	quest.7B2B010300060000.quest_desc: [
+		"Filtered items are destroyed on pickup instead of taking space."
+		""
+		"Set it to gravel and rotten flesh and forget they exist."
+	]
+	quest.7B2B010300060000.quest_subtitle: "Craft a void upgrade"
+	quest.7B2B010300060000.title: "Trash Compactor"
+	quest.7B2B010300070000.quest_desc: [
+		"The backpack feeds you from its own food supply when you get"
+		"hungry."
+		""
+		"Stock it once and stop thinking about dinner."
+	]
+	quest.7B2B010300070000.quest_subtitle: "Craft a feeding upgrade"
+	quest.7B2B010300070000.title: "Packed Lunch"
+	quest.7B2B010300080000.quest_desc: [
+		"Stacks in your inventory are topped up from the backpack's"
+		"stores."
+		""
+		"Torches, blocks, arrows — always full, straight from the pack."
+	]
+	quest.7B2B010300080000.quest_subtitle: "Craft a restock upgrade"
+	quest.7B2B010300080000.title: "Bottomless Hotbar"
+	quest.7B2B010300090000.quest_desc: [
+		"The first material tier."
+		""
+		"More inventory room and more upgrade slots, so the pack can"
+		"finally do several jobs at once."
+	]
+	quest.7B2B010300090000.quest_subtitle: "Craft an iron backpack"
+	quest.7B2B010300090000.title: "Iron Backpack"
+	quest.7B2B0103000A0000.quest_desc: [
+		"The top of the backpack ladder."
+		""
+		"Maximum slots, maximum upgrade room — everything you own, on"
+		"your back."
+	]
+	quest.7B2B0103000A0000.quest_subtitle: "Craft a netherite backpack"
+	quest.7B2B0103000A0000.title: "Netherite Backpack"
+	quest.7B2B0103000B0000.quest_desc: [
+		"Every slot in the pack holds more than a single stack."
+		""
+		"One mining trip stops being limited by inventory space at all."
+	]
+	quest.7B2B0103000B0000.quest_subtitle: "Craft a stack upgrade"
+	quest.7B2B0103000B0000.title: "Deeper Pockets"
+	quest.7B2B0103000C0000.quest_desc: [
+		"The backpack becomes impossible to lose."
+		""
+		"Dropped on death it no longer burns, blows up or despawns —"
+		"it simply waits for you to come back."
+	]
+	quest.7B2B0103000C0000.quest_subtitle: "Craft an everlasting upgrade"
+	quest.7B2B0103000C0000.title: "Everlasting"
+	quest.7B2D010300010000.quest_desc: [
+		"The heart of the network."
+		""
+		"Place it against your chests and every inventory it touches"
+		"becomes one shared pool."
+	]
+	quest.7B2D010300010000.quest_subtitle: "Craft an inventory connector"
+	quest.7B2D010300010000.title: "Inventory Connector"
+	quest.7B2D010300020000.quest_desc: [
+		"Cheap glue for a chest wall."
+		""
+		"Trim bridges the gaps, linking chests to the connector without"
+		"them having to touch it directly."
+	]
+	quest.7B2D010300020000.quest_subtitle: "Craft some trim"
+	quest.7B2D010300020000.title: "Trim"
+	quest.7B2D010300030000.quest_desc: [
+		"One screen for every chest you own."
+		""
+		"Search, sort, take and deposit across the whole network without"
+		"opening a single lid."
+	]
+	quest.7B2D010300030000.quest_subtitle: "Craft a storage terminal"
+	quest.7B2D010300030000.title: "Storage Terminal"
+	quest.7B2D010300040000.quest_desc: [
+		"The network, through walls and across rooms."
+		""
+		"Run cable wherever chests need to live away from the connector."
+	]
+	quest.7B2D010300040000.quest_subtitle: "Craft inventory cable"
+	quest.7B2D010300040000.title: "Inventory Cable"
+	quest.7B2D010300050000.quest_desc: [
+		"The business end of a cable run."
+		""
+		"It hooks a far-off inventory onto the network — the connector"
+		"room stays tidy while the storage sprawls."
+	]
+	quest.7B2D010300050000.quest_subtitle: "Craft a cable connector"
+	quest.7B2D010300050000.title: "Cable Connector"
+	quest.7B2D010300060000.quest_desc: [
+		"A drop-off point that feeds an inventory."
+		""
+		"Items dropped onto it land in the container it points at —"
+		"give it a filter to make it picky."
+	]
+	quest.7B2D010300060000.quest_subtitle: "Craft an inventory hopper"
+	quest.7B2D010300060000.title: "Inventory Hopper"
+	quest.7B2D010300070000.quest_desc: [
+		"A storage terminal with a crafting grid built in."
+		""
+		"Ingredients come straight out of the network, so you craft"
+		"from everything you own at once."
+	]
+	quest.7B2D010300070000.quest_subtitle: "Craft a crafting terminal"
+	quest.7B2D010300070000.title: "Crafting Terminal"
+	quest.7B2D010300080000.quest_desc: [
+		"Your storage screen, without the walk."
+		""
+		"Link it to a terminal and open the network from a distance"
+		"anywhere nearby."
+	]
+	quest.7B2D010300080000.quest_subtitle: "Craft a wireless terminal"
+	quest.7B2D010300080000.title: "Wireless Terminal"
+	quest.7B2D010300090000.quest_desc: [
+		"The whole network, one click away, wherever you are."
+		""
+		"Bind it to your terminal and stop coming home to fetch things"
+		"at all."
+	]
+	quest.7B2D010300090000.quest_subtitle: "Craft an advanced wireless terminal"
+	quest.7B2D010300090000.title: "Advanced Wireless"
+	quest.7B2D0103000A0000.quest_desc: [
+		"Teach your machines to be selective."
+		""
+		"Configure it with a set of items and slot it into devices that"
+		"accept filters."
+	]
+	quest.7B2D0103000A0000.quest_subtitle: "Craft an item filter"
+	quest.7B2D0103000A0000.title: "Item Filter"
+	quest.7B30010300010000.quest_desc: [
+		"A compass always points to your world spawn, not to north."
+		""
+		"That is more useful than it sounds, and it is the base of almost"
+		"every navigation item there is."
+	]
+	quest.7B30010300010000.quest_subtitle: "Craft a compass"
+	quest.7B30010300010000.title: "Which Way Is North"
+	quest.7B30010300020000.quest_desc: [
+		"Eight paper and a compass."
+		""
+		"Fill one in as you travel and you stop getting lost in the same"
+		"three places."
+	]
+	quest.7B30010300020000.quest_subtitle: "Craft a map"
+	quest.7B30010300020000.title: "Draw the Map"
+	quest.7B30010300030000.quest_desc: [
+		"Underground there is no way to know whether it is safe to surface."
+		""
+		"A clock fixes that for four gold."
+	]
+	quest.7B30010300030000.quest_subtitle: "Craft a clock"
+	quest.7B30010300030000.title: "Tell the Time"
+	quest.7B30010300040000.quest_desc: [
+		"Named mobs never despawn."
+		""
+		"A lead saves you herding animals across half the world on foot."
+	]
+	quest.7B30010300040000.quest_subtitle: "Get a name tag and a lead"
+	quest.7B30010300040000.title: "Name Tag and Lead"
+	quest.7B30010300050000.quest_desc: [
+		"The same inventory from anywhere in any dimension."
+		""
+		"One at base and one in your pack changes how far you can travel."
+	]
+	quest.7B30010300050000.quest_subtitle: "Craft an ender chest"
+	quest.7B30010300050000.title: "Somewhere to Put It"
+	quest.7B30010300060000.quest_desc: [
+		"Five iron and a chest each. Expensive early, essential later."
+		""
+		"Everything automated starts with one of these."
+	]
+	quest.7B30010300060000.quest_subtitle: "Craft hoppers"
+	quest.7B30010300060000.title: "Hoppers"
+	quest.7B30010300070000.quest_desc: [
+		"One slot that holds a stack's worth of mixed odds and ends."
+		""
+		"It will not fix a full inventory, but it buys you room."
+	]
+	quest.7B30010300070000.quest_subtitle: "Craft a bundle"
+	quest.7B30010300070000.title: "Bundle It Up"
+	quest.7B30010300080000.quest_desc: [
+		"Keeps its contents when broken, which no other container does."
+		""
+		"The single biggest quality-of-life item vanilla has."
+	]
+	quest.7B30010300080000.quest_subtitle: "Craft a shulker box"
+	quest.7B30010300080000.title: "Portable Storage"
+	quest.7B30020300010000.quest_desc: [
+		"Place one, name it, and it joins your network."
+		""
+		"Put the first at base. Put the second wherever you keep"
+		"walking back to."
+	]
+	quest.7B30020300010000.quest_subtitle: "Place a waystone"
+	quest.7B30020300010000.title: "First Waystone"
+	quest.7B30020300020000.quest_desc: [
+		"Reusable, with a cooldown."
+		""
+		"This is the item that stops you building roads."
+	]
+	quest.7B30020300020000.quest_subtitle: "Craft a warp stone"
+	quest.7B30020300020000.title: "Warp Stone"
+	quest.7B30020300030000.quest_desc: [
+		"Single use, but cheap and stackable."
+		""
+		"Carry a few as an escape route."
+	]
+	quest.7B30020300030000.quest_subtitle: "Craft warp scrolls"
+	quest.7B30020300030000.title: "Warp Scrolls"
+	quest.7B30020300040000.quest_desc: [
+		"Step on it and go, with no menu at all."
+		""
+		"Chain them and you have a transit system."
+	]
+	quest.7B30020300040000.quest_subtitle: "Build a warp plate"
+	quest.7B30020300040000.title: "Warp Plate"
+	quest.7B31010300010000.quest_desc: [
+		"A soft blue metal vanilla never heard of and Mekanism cannot"
+		"live without."
+		""
+		"It spawns generously through the upper half of the world, so"
+		"one honest mining trip funds your first machines."
+	]
+	quest.7B31010300010000.quest_subtitle: "Smelt eight osmium ingots"
+	quest.7B31010300010000.title: "Osmium"
+	quest.7B31010300020000.quest_desc: [
+		"A furnace that folds one material into another: redstone into"
+		"iron for alloy, carbon into iron for steel."
+		""
+		"Nearly every recipe in the mod traces back to this block. Feed"
+		"it power from any FE source and it gets to work."
+	]
+	quest.7B31010300020000.quest_subtitle: "Craft a metallurgic infuser"
+	quest.7B31010300020000.title: "Metallurgic Infuser"
+	quest.7B31010300030000.quest_desc: [
+		"Redstone folded into iron — the first rung of the alloy ladder"
+		"and an ingredient in half the machines ahead."
+		""
+		"Enrich your redstone first and each dust stretches eight times"
+		"as far in the infuser."
+	]
+	quest.7B31010300030000.quest_subtitle: "Infuse eight infused alloys"
+	quest.7B31010300030000.title: "Infused Alloy"
+	quest.7B31010300040000.quest_desc: [
+		"The chassis every proper machine bolts onto: a steel frame"
+		"with an osmium core and glass panels."
+		""
+		"Steel comes from the infuser too — iron plus carbon, twice"
+		"over. Keep a stack of it moving and casings stop being a chore."
+	]
+	quest.7B31010300040000.quest_subtitle: "Craft a steel casing"
+	quest.7B31010300040000.title: "Steel Casing"
+	quest.7B31010300050000.quest_desc: [
+		"One raw ore in, two dusts out — your ore supply just doubled."
+		""
+		"It also makes enriched redstone and carbon, which slash the"
+		"infuser's appetite, and enriched obsidian for the alloys at"
+		"the top of the ladder."
+	]
+	quest.7B31010300050000.quest_subtitle: "Craft an enrichment chamber"
+	quest.7B31010300050000.title: "Enrichment Chamber"
+	quest.7B31010300060000.quest_desc: [
+		"The chamber's opposite number: it grinds ingots back to dust,"
+		"cobble down to gravel and sand, and plants into bio fuel."
+		""
+		"You will want its dusts for the electrolytic core later, so"
+		"park it next to the enrichment chamber."
+	]
+	quest.7B31010300060000.quest_subtitle: "Craft a crusher"
+	quest.7B31010300060000.title: "Crusher"
+	quest.7B31010300070000.quest_desc: [
+		"A furnace that runs on FE instead of coal."
+		""
+		"On its own it merely matches vanilla speed — the point is the"
+		"upgrade slots, and the factory versions that smelt a whole"
+		"ore line at once."
+	]
+	quest.7B31010300070000.quest_subtitle: "Craft an energized smelter"
+	quest.7B31010300070000.title: "Energized Smelter"
+	quest.7B31010300080000.quest_desc: [
+		"A pocket battery of infused alloy, gold and redstone."
+		""
+		"It charges your portable gear, but mostly it is an ingredient:"
+		"energy cubes and a surprising number of machines want one"
+		"baked in."
+	]
+	quest.7B31010300080000.quest_subtitle: "Craft an energy tablet"
+	quest.7B31010300080000.title: "Energy Tablet"
+	quest.7B31010300090000.quest_desc: [
+		"The cube banks FE; universal cables move it, and they speak"
+		"every mod's power dialect on both ends."
+		""
+		"Mekanism itself generates nothing without its Generators"
+		"sibling — plug in whatever your pack burns, pedals or splits."
+	]
+	quest.7B31010300090000.quest_subtitle: "Craft an energy cube and eight cables"
+	quest.7B31010300090000.title: "Power Grid"
+	quest.7B310103000A0000.quest_desc: [
+		"The same machine, widened to three parallel slots."
+		""
+		"Your existing enrichment chamber is an ingredient, not a"
+		"casualty — factories are how every Mekanism machine scales"
+		"without multiplying blocks."
+	]
+	quest.7B310103000A0000.quest_subtitle: "Upgrade the chamber into a factory"
+	quest.7B310103000A0000.title: "Enriching Factory"
+	quest.7B310103000B0000.quest_desc: [
+		"Five slots wide, built around advanced circuits — infused"
+		"alloy layered onto the basic ones."
+		""
+		"From here each tier swallows the last, so nothing you built"
+		"earlier is ever wasted."
+	]
+	quest.7B310103000B0000.quest_subtitle: "Craft an advanced enriching factory"
+	quest.7B310103000B0000.title: "Advanced Factory"
+	quest.7B310103000C0000.quest_desc: [
+		"The top of the ladder: infused alloy takes diamond to become"
+		"reinforced, then refined obsidian to become atomic."
+		""
+		"Refined obsidian means crushed obsidian, enriched, then"
+		"compressed with osmium — plan a production line, not a batch."
+	]
+	quest.7B310103000C0000.quest_subtitle: "Forge four atomic alloys"
+	quest.7B310103000C0000.title: "Atomic Alloy"
+	quest.7B310103000D0000.quest_desc: [
+		"A mining robot in a box: give it a filter and a radius and it"
+		"teleports matching blocks straight into its buffer."
+		""
+		"Filter by ore tag rather than block, and let it replace what"
+		"it takes with cobble so the landscape keeps its dignity."
+	]
+	quest.7B310103000D0000.quest_subtitle: "Build the digital miner"
+	quest.7B310103000D0000.title: "Digital Miner"
+	quest.7B310103000E0000.quest_desc: [
+		"Splits water into hydrogen and oxygen — your first step into"
+		"Mekanism's chemical side."
+		""
+		"The electrolytic core wants osmium, iron and gold dusts, which"
+		"is exactly what your crusher is for."
+	]
+	quest.7B310103000E0000.quest_subtitle: "Craft an electrolytic separator"
+	quest.7B310103000E0000.title: "Electrolytic Separator"
+	quest.7B310103000F0000.quest_desc: [
+		"Turns gases into fluids and back again, one button to flip"
+		"the direction."
+		""
+		"Whenever a recipe wants the liquid form of something you only"
+		"have as gas — or the reverse — this is the adapter."
+	]
+	quest.7B310103000F0000.quest_subtitle: "Craft a rotary condensentrator"
+	quest.7B310103000F0000.title: "Rotary Condensentrator"
+	quest.7B31010300100000.quest_desc: [
+		"Seven slots of enrichment behind elite circuits and"
+		"reinforced alloy."
+		""
+		"This is the industrial base the rest of Mekanism assumes you"
+		"have: from here the mod opens into chemistry, fission and the"
+		"Meka-suit."
+	]
+	quest.7B31010300100000.quest_subtitle: "Craft an elite enriching factory"
+	quest.7B31010300100000.title: "Elite Factory"
+	quest.7B3C010300010000.quest_desc: [
+		"Rope placed from the top climbs like a ladder, ties up boats,"
+		"and drops safely down any shaft. It is woven from flax, so"
+		"start a small patch the moment you find seeds."
+		""
+		"Hang a pulley block above the rope and power it: the wheel"
+		"spools the line up and down for you. An elevator shaft with"
+		"no pistons and no slime."
+	]
+	quest.7B3C010300010000.quest_subtitle: "Craft rope and a pulley block"
+	quest.7B3C010300010000.title: "Rope and Pulley"
+	quest.7B3C010300020000.quest_desc: [
+		"A small portable inventory that keeps its contents when you"
+		"break it, stitched from the same flax as your rope."
+		""
+		"Early on it is the shulker box you can actually afford. Carry"
+		"one on mining trips and walk home with double the loot."
+	]
+	quest.7B3C010300020000.quest_subtitle: "Craft a sack"
+	quest.7B3C010300020000.title: "Sack"
+	quest.7B3C010300030000.quest_desc: [
+		"The cage scoops up small mobs whole; the jar catches the even"
+		"smaller things -- fish, bees -- and holds fluids besides."
+		""
+		"Use the empty cage on a critter to catch it. Both blocks keep"
+		"their contents when broken, so your zoo travels with you."
+	]
+	quest.7B3C010300030000.quest_subtitle: "Craft a cage and a jar"
+	quest.7B3C010300030000.title: "Cage and Jar"
+	quest.7B3C010300040000.quest_desc: [
+		"Mount a faucet on a tank, jar or cauldron and give it a"
+		"redstone pulse: it moves one dose of fluid into whatever sits"
+		"below, no bucket-clicking involved."
+		""
+		"It pulls items out of containers one at a time too, which"
+		"makes it a dirt-cheap dropper for slow, precise automation."
+	]
+	quest.7B3C010300040000.quest_subtitle: "Craft a faucet"
+	quest.7B3C010300040000.title: "Faucet"
+	quest.7B3C010300050000.quest_desc: [
+		"A shulker box reinforced with a netherite ingot: blast-proof,"
+		"theft-proof, and bound to you. Only the owner or someone"
+		"holding the right key can open it."
+		""
+		"Like the sack, it keeps its contents when broken -- except"
+		"this one also survives the creeper that finds your vault."
+	]
+	quest.7B3C010300050000.quest_subtitle: "Assemble a safe"
+	quest.7B3C010300050000.title: "Safe"
+	quest.7B3C010300060000.quest_desc: [
+		"A hand crank for redstone: each turn nudges the output up a"
+		"notch, from zero all the way to fifteen."
+		""
+		"Perfect for testing contraptions, or for dialing in an exact"
+		"signal without building a tower of repeaters."
+	]
+	quest.7B3C010300060000.quest_subtitle: "Craft a crank"
+	quest.7B3C010300060000.title: "Crank"
+	quest.7B3C010300070000.quest_desc: [
+		"Cog blocks pass strong redstone power to every cog they"
+		"touch, snaking a signal along walls and ceilings with no"
+		"wiring at all."
+		""
+		"A crank at the end of a cog line makes a tidy manual switch"
+		"for doors, lamps and farms. One craft yields six."
+	]
+	quest.7B3C010300070000.quest_subtitle: "Craft cog blocks"
+	quest.7B3C010300070000.title: "Cog Blocks"
+	quest.7B3C010300080000.quest_desc: [
+		"Rotates whatever sits against its face, one quarter turn per"
+		"redstone pulse. It spins mobs too, if you enjoy that."
+		""
+		"Use it to re-orient stubborn blocks that refuse to face the"
+		"right way, or to build a windmill that actually turns."
+	]
+	quest.7B3C010300080000.quest_subtitle: "Craft a turn table"
+	quest.7B3C010300080000.title: "Turn Table"
+	quest.7B3C010300090000.quest_desc: [
+		"A piston that has given up on subtlety. Power it and it hurls"
+		"whatever stands on it into the air -- or down a corridor, if"
+		"you lay it on its side."
+		""
+		"Chain a few in sequence for the fastest hallway in the base."
+	]
+	quest.7B3C010300090000.quest_subtitle: "Craft a spring launcher"
+	quest.7B3C010300090000.title: "Spring Launcher"
+	quest.7B3C0103000A0000.quest_desc: [
+		"A slim wall shelf that keeps items where you can see them"
+		"instead of buried in a chest. Books, tools, trophies -- it"
+		"displays anything."
+		""
+		"Cheap enough to line a whole workshop: three slabs make two."
+	]
+	quest.7B3C0103000A0000.quest_subtitle: "Craft item shelves"
+	quest.7B3C0103000A0000.title: "Item Shelf"
+	quest.7B3C0103000B0000.quest_desc: [
+		"A proper display stand. Whatever you set on it hovers gently"
+		"above the stone, visible from across the room."
+		""
+		"Statues, sea lanterns and hard-won loot all read better on a"
+		"pedestal than in yet another item frame."
+	]
+	quest.7B3C0103000B0000.quest_subtitle: "Craft pedestals"
+	quest.7B3C0103000B0000.title: "Pedestal"
+	quest.7B3C0103000C0000.quest_desc: [
+		"There is no recipe for the world. Globes turn up in shipwreck"
+		"holds and on the wandering trader's stranger price lists, so"
+		"earning one means going out and looking."
+		""
+		"Set it spinning on a pedestal for a centerpiece, and try"
+		"renaming it in an anvil first -- some names change the globe."
+	]
+	quest.7B3C0103000C0000.quest_subtitle: "Track down a globe"
+	quest.7B3C0103000C0000.title: "The Globe"
+	quest.7BAE5A98D0EA2865.quest_desc: [
+		"A Fan blowing through a block processes items in its path: through lava it smelts, through fire it smokes food, through water it washes."
+		""
+		"Fan speed changes the range, not how fast items are processed. It works on belts and depots too."
+	]
+	quest.7BAE5A98D0EA2865.title: "Encased Fan"
+	quest.7DA3D76FDF9593AD.quest_desc: [
+		"Put a Basin on the ground and a Mechanical Mixer above it, and it will automate shapeless crafting recipes and a few special ones."
+		""
+		"Some recipes only run when the basin is heated from below. That comes later."
+	]
+	quest.7DA3D76FDF9593AD.title: "Basin and Mixer"
+	quest.7DC6B9E2EF778D1B.quest_desc: [
+		"Buffers stop trains at the end of the line. Headstocks and couplers finish off the ends of your carriages."
+		""
+		"They are decorative, but no train looks right without them."
+	]
+	quest.7DC6B9E2EF778D1B.title: "Buffers and Headstocks"
+	quest.7DF24DD5C018FABC.quest_desc: [
+		"Craft Rose Quartz from quartz and redstone, polish it with Sand Paper (hold right click), and put it on an Iron Sheet to make an Electron Tube."
+		""
+		"Tubes are the brains of the smarter machines: Deployers, Mechanical Crafters, Display Boards and train signals."
+	]
+	quest.7DF24DD5C018FABC.title: "Electron Tubes"
+}

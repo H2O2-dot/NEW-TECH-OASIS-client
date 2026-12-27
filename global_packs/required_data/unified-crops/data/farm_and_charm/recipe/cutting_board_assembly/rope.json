@@ -1,0 +1,19 @@
+{
+  "type": "farm_and_charm:cutting_board_assembly",
+  "ordered": true,
+  "ingredients": [
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "tag": "c:crops/barley"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "result": {
+    "id": "farm_and_charm:rope",
+    "count": 6
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "farmersdelight:onion",
+    "farmersdelight:tomato",
+    "pamhc2crops:cornitem",
+    "pamhc2crops:lettuceitem",
+    "pamhc2crops:onionitem",
+    "pamhc2crops:tomatoitem"
+  ]
+}
