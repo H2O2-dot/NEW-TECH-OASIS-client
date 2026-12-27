@@ -37,7 +37,7 @@ Minecraft **1.21.1** · **NeoForge 21.1.268** · Java **21**
   农场与魅力、烛光晚餐、葡萄园等 Let's Do 系列
 - 精妙存储 / 精妙背包、汤姆的简易存储、Create 物流
 - 传送石碑、锦致装饰、Refurbished Furniture、Jade
-- JEI、Xaero 小地图/世界地图、Sodium、Iris、Lithium、FerriteCore、ModernFix 等
+- JEI、Xaero 小地图/世界地图、Sodium、Lithium、FerriteCore、ModernFix 等
 - **FTB Quests 2101.1.42 + FTB Library 2101.1.41 + FTB Teams 2101.1.12**
 
 ### 任务书
